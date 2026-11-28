@@ -901,6 +901,9 @@ const SERVER_LINES = [
   'Reports are now processed in order of how funny they are.',
   'BotGuard signature database updated. Somewhat.',
   'Server tip: if you are losing, try not losing.',
+  'Server maintenance scheduled for never. Enjoy.',
+  'Reminder: reporting players does nothing. But it feels nice.',
+  'This server is powered by one raccoon on a treadmill.',
 ];
 
 const BANDIT_QUIPS = {
