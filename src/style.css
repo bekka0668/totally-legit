@@ -674,3 +674,5 @@ input[type="range"] { width: 100%; accent-color: var(--signal); }
 .fx-balloons { background: radial-gradient(circle at 35% 35%, #ff5d8f 0 16%, transparent 17%), radial-gradient(circle at 62% 45%, #ffd23f 0 16%, transparent 17%), radial-gradient(circle at 48% 62%, #43d9ff 0 16%, transparent 17%), #20284a; }
 
 .h-ammo b.low { color: var(--danger); }
+
+.fx-leaves { background: radial-gradient(ellipse at 30% 40%, #ff8a2a 0 14%, transparent 15%), radial-gradient(ellipse at 65% 55%, #ffb03a 0 14%, transparent 15%), radial-gradient(ellipse at 45% 72%, #d4541a 0 12%, transparent 13%), #2a1e14; }
