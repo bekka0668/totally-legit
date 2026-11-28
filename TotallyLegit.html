@@ -7135,7 +7135,7 @@ const HUD = {
         e.board.innerHTML = `<div class="bd-head"><span>${U.esc(M.def.name)}</span><span>${U.fmtTime(M.time)} left</span></div>
           <table><thead><tr><th>#</th><th>Player</th><th>K</th><th>D</th><th>Ping</th></tr></thead><tbody>
           ${rows.map((r, i) => `${this.teamRow(rows, i, M)}<tr class="${r.isPlayer ? 'me' : ''}"><td>${i + 1}</td><td style="color:${r.col}">${U.esc(r.name)}</td><td>${r.k}</td><td>${r.d}</td><td>${r.ping}</td></tr>`).join('')}
-          </tbody></table><div class="bd-foot">${U.fmt(Chat.reports)} reports filed · ${AC.admin ? 'admin ' + U.esc(AC.admin.name) + ' is watching' : 'admin is AFK (for now)'} · BotGuard ${Math.round(AC.det)}%</div>`;
+          </tbody></table><div class="bd-foot">K/D ${M.p.deaths ? (M.p.kills / M.p.deaths).toFixed(2) : M.p.kills} · ${U.fmt(Chat.reports)} reports filed · ${AC.admin ? 'admin ' + U.esc(AC.admin.name) + ' is watching' : 'admin is AFK (for now)'} · BotGuard ${Math.round(AC.det)}%</div>`;
         e.board.hidden = false;
       }
     } else if (!e.board.hidden) e.board.hidden = true;
