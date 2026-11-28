@@ -129,6 +129,7 @@ const Match = {
     s.kills += this.st.kills; s.deaths += this.st.deaths; s.hs += this.st.hs; s.shots += this.st.shots; s.hits += this.st.hits;
     s.crEarned += this.earn.total; s.saltEarned += this.earn.salt; s.reports += Chat.reports;
     s.peakSus = Math.max(s.peakSus, Math.round(Chat.peak)); s.bestStreak = Math.max(s.bestStreak, this.st.best);
+    s.bestMulti = Math.max(s.bestMulti || 0, this.st.multiMax || 0);
     s.bestMatch = Math.max(s.bestMatch, Math.round(this.earn.total)); s.chatMsgs += Chat.msgs;
     s.playTime += this.clock;
     Extras.afterStats();

@@ -4166,6 +4166,7 @@ const Match = {
     s.kills += this.st.kills; s.deaths += this.st.deaths; s.hs += this.st.hs; s.shots += this.st.shots; s.hits += this.st.hits;
     s.crEarned += this.earn.total; s.saltEarned += this.earn.salt; s.reports += Chat.reports;
     s.peakSus = Math.max(s.peakSus, Math.round(Chat.peak)); s.bestStreak = Math.max(s.bestStreak, this.st.best);
+    s.bestMulti = Math.max(s.bestMulti || 0, this.st.multiMax || 0);
     s.bestMatch = Math.max(s.bestMatch, Math.round(this.earn.total)); s.chatMsgs += Chat.msgs;
     s.playTime += this.clock;
     Extras.afterStats();
@@ -7593,6 +7594,7 @@ const Hub = {
       ['Reports against you', U.fmt(s.reports)], ['Rage quits caused', U.fmt(s.ragequits)], ['Peak suspicion', s.peakSus + '%'], ['Time played', fmtDur(s.playTime)],
       ['Solo vs Squad wins', U.fmt((s.modeWins || {}).squad || 0)], ['Clutch series won', U.fmt((s.modeWins || {}).clutch || 0)],
       ['Rounds won', U.fmt(s.roundsWon || 0)], ['Team wins · teammate kills', U.fmt((s.modeWins || {}).tdm || 0) + ' · ' + U.fmt(s.allyKills || 0)],
+      ['Best multi-kill', U.fmt(s.bestMulti || 0)],
       ['Favorite gun', (() => { const gk = s.gunKills || {}, id = Object.keys(gk).sort((a, b) => gk[b] - gk[a])[0]; return id ? WEAPON_BY_ID[id].name + ' · ' + U.fmt(gk[id]) : 'none yet'; })()],
       ['Jump-shot kills', U.fmt(s.jumpKills || 0)], ['No-scope kills', U.fmt(s.noScopes || 0)], ['Best style score', U.fmt(s.bestStyle || 0)], ['Top style rank', STYLE_RANKS[s.topStyleRank || 0].name],
       ['Rival cheaters killed', U.fmt(s.rivals || 0)], ['Ban waves', U.fmt(s.waves || 0)], ['Loader parts', U.fmt(Save.data.parts || 0)], ['Pass tier', Extras.passInfo().tier + ' / ' + PASS_TIERS],
