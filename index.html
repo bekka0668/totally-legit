@@ -2003,6 +2003,7 @@ const CONTRACTS = [
   { id: 'hs', text: 'Get {n} headshot kills', stat: 'hs', base: 15, pay: 1.2 },
   { id: 'wall', text: 'Get {n} kills through walls', stat: 'wall', base: 8, pay: 1.6, req: () => Shop.S.wallbang || Save.data.weapons.rail },
   { id: 'multi', text: 'Get {n} multi-kills', stat: 'multi', base: 5, pay: 1.5 },
+  { id: 'nade', text: 'Get {n} grenade kills', stat: 'nade', base: 6, pay: 1.5 },
   { id: 'jump', text: 'Get {n} jump-shot kills', stat: 'jump', base: 5, pay: 1.7 },
   { id: 'rival', text: 'Kill {n} rival cheaters', stat: 'rival', base: 2, pay: 2.5, fixed: true, req: () => Save.data.maps.court },
   { id: 'style', text: 'Score {n} style points in one match', stat: 'style', base: 400, pay: 1.4, max: true },
@@ -4881,7 +4882,7 @@ const Match = {
       Chat.onPlayerKill(b, ctx);
       AC.onKill(ctx);
       More.onKill(info);
-      if (info.nade) Save.data.stats.nadeKills = (Save.data.stats.nadeKills || 0) + 1;
+      if (info.nade) { Save.data.stats.nadeKills = (Save.data.stats.nadeKills || 0) + 1; Extras.track('nade', 1); }
       if (killGun) { const gk = Save.data.stats.gunKills || (Save.data.stats.gunKills = {}); gk[killGun.id] = (gk[killGun.id] || 0) + 1; }
       if (ctx.quiet && this.weapon().id === 'xbow') Save.data.stats.xbowKills = (Save.data.stats.xbowKills || 0) + 1;
       Style.onKill(b, info, ctx);
