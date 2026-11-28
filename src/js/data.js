@@ -364,6 +364,7 @@ const XHAIRS = [
   { id: 'brackets', name: 'Brackets', cost: 80 },
   { id: 'triangle', name: 'Triforce-ish', cost: 120 },
   { id: 'plus', name: 'Thicc Plus', cost: 50 },
+  { id: 'arrow', name: 'Down Arrow', cost: 70 },
   { id: 'bullseye', name: 'Bullseye', cost: 160 },
   { id: 'star', name: 'Gold Star', cost: 0, pass: true },
   { id: 'ringx', name: 'Target Locked', cost: 0, pass: true },
