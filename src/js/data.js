@@ -1046,6 +1046,9 @@ const RANK_XP = RANKS.map((_, i) => i === 0 ? 0 : Math.round(60 * Math.pow(1.62,
 const ACH = (id, name, desc, salt, test) => ({ id, name, desc, salt, test });
 const ACHIEVEMENTS = [
   ACH('owner', 'Untouchable', 'Buy Server Owner. BotGuard works for you now.', 100, () => !!Save.data.owned.sp6),
+  ACH('multi5', 'Five At Once', 'Get a 5-kill multi-kill.', 30, s => (s.bestMulti || 0) >= 5),
+  ACH('kd10', 'Statistically Suspicious', 'Have a career K/D of 10 or more after 200 kills.', 40, s => s.kills >= 200 && s.kills / Math.max(1, s.deaths) >= 10),
+  ACH('salt10k', 'Salt Mine Owner', 'Collect 10,000 salt.', 60, s => s.saltEarned >= 10000),
   ACH('favgun', 'Loyal', 'Get 500 kills with a single gun.', 30, s => Object.values(s.gunKills || {}).some(n => n >= 500)),
   ACH('allguns', 'Jack Of All Trades', 'Get a kill with every gun.', 40, s => WEAPONS.every(w => (s.gunKills || {})[w.id] > 0)),
   ACH('matches100', 'Regular Customer', 'Play 100 matches.', 30, s => s.matches >= 100),
