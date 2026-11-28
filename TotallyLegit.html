@@ -5802,6 +5802,7 @@ const Extras = {
     U.shuffle(foes.slice()).slice(0, n).forEach((b, i) => this.makeRival(b, 6 + i * 5));
   },
   makeRival(b, delay) {
+    Chat.queueServer(`BotGuard: suspicious activity from ${b.name}. Rival cheater in the lobby.`, (delay || 6) - 1);
     b.cheater = true; b.accVar *= 1.6; b.prevAcc = b.col.acc; b.prevHex = b.colHex;
     b.col.acc = U.hex('#b14dff'); b.colHex = '#b14dff';
     const other = Match.bots.find(o => o !== b && o.team !== 'blue');
