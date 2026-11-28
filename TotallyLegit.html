@@ -7342,7 +7342,7 @@ const Hub = {
           <h1>Pick a lobby</h1>
           <p class="lede">Every kill pays credits. Credits buy cheats. Nobody on these servers is checking.</p>
         </div>
-        <button class="btn primary big" data-act="play" data-map="${last.id}">Quick play · ${U.esc(last.name)}</button>
+        <button class="btn primary big" data-act="play" data-map="${last.id}">Quick play · ${U.esc(last.name)} · ${U.esc(mode.name)}</button>
       </header>
       ${Shop.canSmurf() ? `<button class="smurf-banner" data-act="tab" data-tab="stats"><b>Ready for a fresh account.</b> Start over in Stats for ×${Shop.smurfMult((Save.data.smurf || 0) + 1).toFixed(2)} credits forever.</button>` : ''}
       ${this.detCard()}
