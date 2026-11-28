@@ -812,6 +812,7 @@ const BOT_NAMES = [
   'Dumbbell_Dave', 'Boot_Loop', 'Rubber_Duck', 'Last_Patch', 'Dev_Null', 'Robo_Ron', 'Clip_It', 'Free_Trial',
   'Cable_Mgmt', 'Frame_Drop', 'Lag_Spike_Lucy', 'Toast_Master', 'Pixel_Pam', 'Server_Steve', 'Mod_Wannabe', 'Smurf_Account',
   'Daily_Grinder', 'Nade_Spammer', 'Camper_Van', 'Rage_Bait', 'Gg_Ez_Greg', 'Report_Bot', 'Uninstall_Ursula', 'Hotkey_Hal',
+  'Spawn_Peeker', 'Ctrl_Alt_Deb', 'Keyboard_Kate', 'Lag_Lord_Lenny', 'Mouse_Acceleration', 'Afk_Albert', 'Respawn_Rosa', 'Bunny_Hopper',
 ];
 const PERSONAS = ['chill', 'salty', 'tryhard', 'troll', 'quiet', 'chill', 'salty'];
 
