@@ -61,7 +61,7 @@ const Style = {
     if (gun && d < 2.5) got.push('close');
     if (ctx.wall) got.push('wall');
     if (gun && !S.infAmmo && (p.ammo[w.id] || 0) === 0) got.push('last');
-    if (this.lastKiller && b === this.lastKiller) { got.push('revenge'); this.lastKiller = null; }
+    if (this.lastKiller && b === this.lastKiller) { got.push('revenge'); this.lastKiller = null; if (U.chance(0.6)) Chat.queue(b, U.pick(CHAT.revenged), U.rand(0.4, 1.2), 0); }
     if (p.hp < 25) got.push('clutch');
     if (gun && M.clock - (p.lastSwitchT || -99) < 0.8) got.push('swap');
     if (ctx.speed) got.push('run');

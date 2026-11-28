@@ -891,6 +891,7 @@ CHAT.rivalDown = ['ok your loader is better', 'how did you beat MY walls', 'refu
 CHAT.nade = ['GRENADE', 'nade!!', 'who threw that', 'run', 'it is stuck to me', 'where did that come from', 'why does it follow me'];
 CHAT.xbow = ['did he just shoot me with a stick', 'silent but deadly', 'i didnt even hear it', 'robin hood over here'];
 CHAT.minigun = ['WHAT IS THAT NOISE', 'he brought a minigun', 'bro is blow drying the map', 'that thing never reloads'];
+CHAT.revenged = ['ok we are even', 'revenge? really?', 'fine, one each', 'you held a grudge huh', 'i deserved that'];
 CHAT.panic = ['wait he stopped hitting everything', 'oh now he misses?', 'he turned it off when the admin came lol', 'suddenly legit'];
 
 const SERVER_LINES = [

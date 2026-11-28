@@ -1877,6 +1877,7 @@ CHAT.rivalDown = ['ok your loader is better', 'how did you beat MY walls', 'refu
 CHAT.nade = ['GRENADE', 'nade!!', 'who threw that', 'run', 'it is stuck to me', 'where did that come from', 'why does it follow me'];
 CHAT.xbow = ['did he just shoot me with a stick', 'silent but deadly', 'i didnt even hear it', 'robin hood over here'];
 CHAT.minigun = ['WHAT IS THAT NOISE', 'he brought a minigun', 'bro is blow drying the map', 'that thing never reloads'];
+CHAT.revenged = ['ok we are even', 'revenge? really?', 'fine, one each', 'you held a grudge huh', 'i deserved that'];
 CHAT.panic = ['wait he stopped hitting everything', 'oh now he misses?', 'he turned it off when the admin came lol', 'suddenly legit'];
 
 const SERVER_LINES = [
@@ -6322,7 +6323,7 @@ const Style = {
     if (gun && d < 2.5) got.push('close');
     if (ctx.wall) got.push('wall');
     if (gun && !S.infAmmo && (p.ammo[w.id] || 0) === 0) got.push('last');
-    if (this.lastKiller && b === this.lastKiller) { got.push('revenge'); this.lastKiller = null; }
+    if (this.lastKiller && b === this.lastKiller) { got.push('revenge'); this.lastKiller = null; if (U.chance(0.6)) Chat.queue(b, U.pick(CHAT.revenged), U.rand(0.4, 1.2), 0); }
     if (p.hp < 25) got.push('clutch');
     if (gun && M.clock - (p.lastSwitchT || -99) < 0.8) got.push('swap');
     if (ctx.speed) got.push('run');
