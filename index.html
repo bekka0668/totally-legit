@@ -7519,7 +7519,7 @@ const Hub = {
         ${c.claimed ? '<span class="inj-done">Claimed</span>' : c.done ? `<button class="btn small primary" data-act="claimdaily" data-i="${i}">Claim</button>` : '<span class="msg">double pay · today only</span>'}
       </div>`;
     }).join('');
-    return `<div class="contracts"><div class="ct-head"><span class="eyebrow">Daily jobs · login streak ${dl.streak} day${dl.streak > 1 ? 's' : ''}</span><span class="msg">New jobs and a bigger login bonus every day you come back (up to 7).</span></div><div class="ct-grid">${cards}</div></div>`;
+    return `<div class="contracts"><div class="ct-head"><span class="eyebrow">Daily jobs · login streak ${dl.streak} day${dl.streak > 1 ? 's' : ''}</span><span class="msg">New jobs in ${24 - new Date().getHours()}h. Bigger login bonus every day you come back (up to 7).</span></div><div class="ct-grid">${cards}</div></div>`;
   },
   contractsHtml() {
     const D = Save.data;
