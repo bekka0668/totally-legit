@@ -690,6 +690,8 @@ input[type="range"] { width: 100%; accent-color: var(--signal); }
 
 .fx-hearts { background: radial-gradient(circle at 40% 42%, #ff5d9e 0 13%, transparent 14%), radial-gradient(circle at 60% 42%, #ff5d9e 0 13%, transparent 14%), radial-gradient(circle at 50% 58%, #ff5d9e 0 15%, transparent 16%), #2a1830; }
 
+.fx-snowfx { background: radial-gradient(circle at 30% 30%, #fff 0 5%, transparent 6%), radial-gradient(circle at 65% 45%, #fff 0 5%, transparent 6%), radial-gradient(circle at 45% 70%, #fff 0 5%, transparent 6%), linear-gradient(#3a5a88, #1c2a44); }
+
 </style>
 </head>
 <body>
@@ -1375,6 +1377,7 @@ const KILLFX = [
   { id: 'saltfx', name: 'Salt Shaker', cost: 300, desc: 'Bots crumble into a pile of salt. Fitting.' },
   { id: 'banned', name: 'BANNED', cost: 650, desc: 'A big red BANNED stamp over every kill. The irony is free.' },
   { id: 'hearts', name: 'No Hard Feelings', cost: 160, desc: 'Bots burst into little pink hearts. Sorry not sorry.' },
+  { id: 'snowfx', name: 'Snowfall', cost: 200, desc: 'Bots crumble into snow that drifts down slowly.' },
   { id: 'leaves', name: 'Autumn', cost: 140, desc: 'Bots fall apart into drifting orange leaves.' },
   { id: 'balloons', name: 'Balloon Pop', cost: 180, desc: 'Bots float away as a bunch of balloons.' },
   { id: 'glitchfx', name: 'Desync', cost: 0, pass: true, desc: 'Bots smear sideways into cyan and magenta cubes. Bandit Pass only.' },
@@ -5286,6 +5289,8 @@ const Match = {
       for (let i = 0; i < 40; i++) this.addPart(x + U.rand(-0.3, 0.3), y + U.rand(0.1, 1.9), z + U.rand(-0.3, 0.3), U.rand(-5, 5), U.rand(-0.3, 0.3), U.rand(-5, 5) * 0.2, 0.11, i % 2 ? [0.2, 1, 1] : [1, 0.2, 0.9], U.rand(0.4, 0.9), 0, 1, 0);
     } else if (kind === 'hearts') {
       for (let i = 0; i < 24; i++) this.addPart(x, y + 1.4, z, U.rand(-2, 2), U.rand(1.5, 4), U.rand(-2, 2), 0.12, [1, U.rand(0.3, 0.5), U.rand(0.55, 0.75)], U.rand(1.2, 2), 1, 0.6, 0);
+    } else if (kind === 'snowfx') {
+      for (let i = 0; i < 50; i++) this.addPart(x + U.rand(-0.6, 0.6), y + U.rand(0.5, 2.2), z + U.rand(-0.6, 0.6), U.rand(-0.4, 0.4), U.rand(0, 0.4), U.rand(-0.4, 0.4), 0.06, [1, 1, 1], U.rand(2.2, 3.5), 0.6, 0.4, 0);
     } else if (kind === 'leaves') {
       for (let i = 0; i < 40; i++) this.addPart(x + U.rand(-0.4, 0.4), y + U.rand(0.5, 2), z + U.rand(-0.4, 0.4), U.rand(-1.5, 1.5), U.rand(0, 1.5), U.rand(-1.5, 1.5), 0.09, [1, U.rand(0.35, 0.65), 0.1], U.rand(1.8, 3), 1.2, 0.1, 0, 0.01, 0.09);
     } else if (kind === 'balloons') {

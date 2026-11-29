@@ -1229,6 +1229,8 @@ const Match = {
       for (let i = 0; i < 40; i++) this.addPart(x + U.rand(-0.3, 0.3), y + U.rand(0.1, 1.9), z + U.rand(-0.3, 0.3), U.rand(-5, 5), U.rand(-0.3, 0.3), U.rand(-5, 5) * 0.2, 0.11, i % 2 ? [0.2, 1, 1] : [1, 0.2, 0.9], U.rand(0.4, 0.9), 0, 1, 0);
     } else if (kind === 'hearts') {
       for (let i = 0; i < 24; i++) this.addPart(x, y + 1.4, z, U.rand(-2, 2), U.rand(1.5, 4), U.rand(-2, 2), 0.12, [1, U.rand(0.3, 0.5), U.rand(0.55, 0.75)], U.rand(1.2, 2), 1, 0.6, 0);
+    } else if (kind === 'snowfx') {
+      for (let i = 0; i < 50; i++) this.addPart(x + U.rand(-0.6, 0.6), y + U.rand(0.5, 2.2), z + U.rand(-0.6, 0.6), U.rand(-0.4, 0.4), U.rand(0, 0.4), U.rand(-0.4, 0.4), 0.06, [1, 1, 1], U.rand(2.2, 3.5), 0.6, 0.4, 0);
     } else if (kind === 'leaves') {
       for (let i = 0; i < 40; i++) this.addPart(x + U.rand(-0.4, 0.4), y + U.rand(0.5, 2), z + U.rand(-0.4, 0.4), U.rand(-1.5, 1.5), U.rand(0, 1.5), U.rand(-1.5, 1.5), 0.09, [1, U.rand(0.35, 0.65), 0.1], U.rand(1.8, 3), 1.2, 0.1, 0, 0.01, 0.09);
     } else if (kind === 'balloons') {
