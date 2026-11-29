@@ -369,6 +369,7 @@ const XHAIRS = [
   { id: 'triangle', name: 'Triforce-ish', cost: 120 },
   { id: 'plus', name: 'Thicc Plus', cost: 50 },
   { id: 'arrow', name: 'Down Arrow', cost: 70 },
+  { id: 'dotring', name: 'Dot Ring', cost: 55 },
   { id: 'bullseye', name: 'Bullseye', cost: 160 },
   { id: 'star', name: 'Gold Star', cost: 0, pass: true },
   { id: 'ringx', name: 'Target Locked', cost: 0, pass: true },

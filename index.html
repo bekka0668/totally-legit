@@ -1355,6 +1355,7 @@ const XHAIRS = [
   { id: 'triangle', name: 'Triforce-ish', cost: 120 },
   { id: 'plus', name: 'Thicc Plus', cost: 50 },
   { id: 'arrow', name: 'Down Arrow', cost: 70 },
+  { id: 'dotring', name: 'Dot Ring', cost: 55 },
   { id: 'bullseye', name: 'Bullseye', cost: 160 },
   { id: 'star', name: 'Gold Star', cost: 0, pass: true },
   { id: 'ringx', name: 'Target Locked', cost: 0, pass: true },
@@ -6561,6 +6562,10 @@ function drawCrosshair(c, x, y, xh, k) {
         c.ellipse(x, y + s * 0.45, s * 0.75, s * 0.58, 0, 0, TAU); c.fill();
         for (const [ox, oy] of [[-1.05, -0.35], [-0.38, -0.95], [0.38, -0.95], [1.05, -0.35]]) { c.beginPath(); c.arc(x + ox * s, y + oy * s, s * 0.3, 0, TAU); c.fill(); }
         return;
+      }
+      case 'dotring': {
+        c.arc(x, y, gap + size * 0.5, 0, TAU); c.stroke();
+        c.beginPath(); c.arc(x, y, th, 0, TAU); c.fill(); return;
       }
       case 'arrow': {
         const s = size * 0.8;
