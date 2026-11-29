@@ -446,6 +446,7 @@ const Hub = {
       ['Solo vs Squad wins', U.fmt((s.modeWins || {}).squad || 0)], ['Clutch series won', U.fmt((s.modeWins || {}).clutch || 0)],
       ['Rounds won', U.fmt(s.roundsWon || 0)], ['Team wins · teammate kills', U.fmt((s.modeWins || {}).tdm || 0) + ' · ' + U.fmt(s.allyKills || 0)],
       ['Best multi-kill', U.fmt(s.bestMulti || 0)],
+      ['Win rate', s.matches ? Math.round(s.wins / s.matches * 100) + '%' : '0%'],
       ['Favorite gun', (() => { const gk = s.gunKills || {}, id = Object.keys(gk).sort((a, b) => gk[b] - gk[a])[0]; return id ? WEAPON_BY_ID[id].name + ' · ' + U.fmt(gk[id]) : 'none yet'; })()],
       ['Jump-shot kills', U.fmt(s.jumpKills || 0)], ['No-scope kills', U.fmt(s.noScopes || 0)], ['Best style score', U.fmt(s.bestStyle || 0)], ['Top style rank', STYLE_RANKS[s.topStyleRank || 0].name],
       ['Rival cheaters killed', U.fmt(s.rivals || 0)], ['Ban waves', U.fmt(s.waves || 0)], ['Loader parts', U.fmt(Save.data.parts || 0)], ['Pass tier', Extras.passInfo().tier + ' / ' + PASS_TIERS],
