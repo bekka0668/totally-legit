@@ -910,6 +910,8 @@ const SERVER_LINES = [
   'Server maintenance scheduled for never. Enjoy.',
   'Reminder: reporting players does nothing. But it feels nice.',
   'This server is powered by one raccoon on a treadmill.',
+  'Fun fact: 100% of reports on this server are ignored.',
+  'Server rules: be nice. Rule enforcement: none.',
 ];
 
 const BANDIT_QUIPS = {
