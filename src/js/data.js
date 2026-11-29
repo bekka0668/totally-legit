@@ -850,7 +850,7 @@ const CHAT = {
   respHi: ['hi', 'hey', 'hello', 'yo'],
   respHiSus: ['hello cheater', 'dont talk to me', 'no'],
   respOther: ['what', 'nobody asked', 'ok', '?', 'lol', 'who asked', 'cool story'],
-  join: ['hi', 'what did i miss', 'why is everyone mad', 'yo', 'who is the cheater', 'hello', 'oh no not this guy again', 'is it safe to join', 'why is the lobby on fire'],
+  join: ['sup nerds', 'did i miss the cheater', 'here for the drama', 'hi', 'what did i miss', 'why is everyone mad', 'yo', 'who is the cheater', 'hello', 'oh no not this guy again', 'is it safe to join', 'why is the lobby on fire'],
   kicked: ['WHO KICKED ME', 'since when is he admin', 'he kicked him??', 'abuse of power', 'the cheater is the ADMIN now?', 'this server is a dictatorship'],
   strike: ['WHAT WAS THAT', 'did the sky just shoot me', 'AIRSTRIKE?? in this game?', 'there are no killstreaks in this mode', 'bro called in the air force'],
   laser: ['A LASER FROM SPACE', 'what is that beam', 'orbital??', 'he has a satellite', 'i just got deleted from orbit'],
