@@ -336,6 +336,8 @@ const SKINS = [
   { id: 'bandit', name: 'Bandit Pink', cost: 700, c0: '#ff4f9a', c1: '#2a1530', pat: 4, spec: 0.6 },
   { id: 'chrome', name: 'Mirror Chrome', cost: 1100, c0: '#e6ebf2', c1: '#7d8896', pat: 0, spec: 1.8 },
   { id: 'void', name: 'The Void', cost: 2500, c0: '#06060c', c1: '#3b1d6e', pat: 13, spec: 1.1 },
+  { id: 'cherry', name: 'Cherry', cost: 110, c0: '#c8102e', c1: '#4a0712', pat: 0, spec: 0.8 },
+  { id: 'graphite', name: 'Graphite', cost: 130, c0: '#4a4f57', c1: '#1c1e22', pat: 7, spec: 0.7 },
   { id: 'lilac', name: 'Lilac', cost: 120, c0: '#c8a2ff', c1: '#4b2a7a', pat: 0, spec: 0.6 },
   { id: 'rust', name: 'Rusted', cost: 240, c0: '#a5532a', c1: '#3a2014', pat: 4, spec: 0.2 },
   { id: 'banana', name: 'Banana Split', cost: 200, c0: '#ffe14d', c1: '#7a4a1f', pat: 3, spec: 0.5 },
