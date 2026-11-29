@@ -822,7 +822,7 @@ const BOT_NAMES = [
 const PERSONAS = ['chill', 'salty', 'tryhard', 'troll', 'quiet', 'chill', 'salty'];
 
 const CHAT = {
-  greet: ['gl hf', 'glhf', 'hi', 'hello', 'yo', 'sup', 'gl', 'o/', 'hey all', 'lets goo', 'ready', 'have fun', 'first game today', 'warming up', 'back again', 'ok lets do this'],
+  greet: ['morning', 'evening all', 'let me cook', 'new mouse who dis', 'gl hf', 'glhf', 'hi', 'hello', 'yo', 'sup', 'gl', 'o/', 'hey all', 'lets goo', 'ready', 'have fun', 'first game today', 'warming up', 'back again', 'ok lets do this'],
   idle0: ['is it just me or is the floor sticky', 'whoever is crouch spamming, stop', 'my mouse battery is at 3%', 'one more game then bed', 'who invited the cheater', 'gg in advance',
     'anyone else lagging?', 'this map again lol', 'my aim is so bad today', 'who keeps camping', 'lol', 'what rank is everyone', 'i should be doing homework', 'need 3 more kills for my daily', 'is this ranked?', 'im so tired', 'who wants to 1v1 after', 'lol i fell off the crate', 'brb in 5', 'nice weather on this map', 'my dog just walked on my keyboard'],
   victim0: ['bro', 'did not see that coming', 'respect', 'ok fair', 'nice shot', 'ns', 'nice one', 'wp', 'dang', 'ok that was clean', 'you got me', 'ugh', 'lucky', 'ouch', 'unlucky me', 'good aim', 'how', 'gg'],
