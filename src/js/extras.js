@@ -402,6 +402,7 @@ const Extras = {
     const M = Match;
     Chat.queue(b, U.pick(CHAT.bossDown), 0.1, 0);
     Save.data.stats.bosses = (Save.data.stats.bosses || 0) + 1;
+    this.track('boss', 1);
     HUD.callout('RAID BOSS DOWN', 'multi'); SFX.streak(6);
     for (let i = 0; i < 6; i++) M.blasts.push({ p: [b.pos[0] + U.rand(-2, 2), U.rand(0.5, 4), b.pos[2] + U.rand(-2, 2)], life: 0.6, max: 0.6 });
     M.bossDown = true;

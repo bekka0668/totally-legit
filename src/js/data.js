@@ -1033,6 +1033,7 @@ const CONTRACTS = [
   { id: 'hs', text: 'Get {n} headshot kills', stat: 'hs', base: 15, pay: 1.2 },
   { id: 'wall', text: 'Get {n} kills through walls', stat: 'wall', base: 8, pay: 1.6, req: () => Shop.S.wallbang || Save.data.weapons.rail },
   { id: 'multi', text: 'Get {n} multi-kills', stat: 'multi', base: 5, pay: 1.5 },
+  { id: 'boss', text: 'Take down {n} raid bosses', stat: 'boss', base: 1, pay: 4, fixed: true, req: () => Save.data.modes.boss },
   { id: 'nade', text: 'Get {n} grenade kills', stat: 'nade', base: 6, pay: 1.5 },
   { id: 'jump', text: 'Get {n} jump-shot kills', stat: 'jump', base: 5, pay: 1.7 },
   { id: 'rival', text: 'Kill {n} rival cheaters', stat: 'rival', base: 2, pay: 2.5, fixed: true, req: () => Save.data.maps.court },
