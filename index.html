@@ -2052,6 +2052,9 @@ const RANK_XP = RANKS.map((_, i) => i === 0 ? 0 : Math.round(60 * Math.pow(1.62,
 const ACH = (id, name, desc, salt, test) => ({ id, name, desc, salt, test });
 const ACHIEVEMENTS = [
   ACH('owner', 'Untouchable', 'Buy Server Owner. BotGuard works for you now.', 100, () => !!Save.data.owned.sp6),
+  ACH('m500', 'No Life', 'Play 500 matches.', 60, s => s.matches >= 500),
+  ACH('w1000', 'Winning Is A Lifestyle', 'Win 1,000 matches.', 100, s => s.wins >= 1000),
+  ACH('hs5k', 'Headhunter', 'Get 5,000 headshot kills.', 50, s => s.hs >= 5000),
   ACH('multi5', 'Five At Once', 'Get a 5-kill multi-kill.', 30, s => (s.bestMulti || 0) >= 5),
   ACH('kd10', 'Statistically Suspicious', 'Have a career K/D of 10 or more after 200 kills.', 40, s => s.kills >= 200 && s.kills / Math.max(1, s.deaths) >= 10),
   ACH('salt10k', 'Salt Mine Owner', 'Collect 10,000 salt.', 60, s => s.saltEarned >= 10000),
