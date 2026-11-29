@@ -6800,7 +6800,7 @@ const HUD = {
       : mid === 'boss' ? (M.bossDown ? 'The raid boss is scrap metal.' : `The boss survived with <b>${Extras.boss ? Math.max(0, Math.round(Extras.boss.hp / Extras.boss.maxHp * 100)) : 0}%</b> health.`)
       : `${ordinal(r.rank)} of ${r.of} on the scoreboard`;
     const winWhy = { ffa: '1st place', squad: 'beat the squad', clutch: 'won the series', tdm: 'team won', gungame: 'finished every gun', heads: '1st place', boss: 'boss defeated' }[mid] || '1st place';
-    const quip = r.early ? 'Leaving early? Credits are credits.' : Chat.peak > 85 ? 'The lobby is in shambles. Beautiful work.' : Chat.peak > 35 ? 'They are starting to notice. Keep going.' : st.kills ? 'Nobody suspects a thing. Yet.' : 'Rough one. You know where to find me.';
+    const quip = r.banned ? 'Banned again? Relax. I know a guy who knows a guy.' : r.kicked ? 'Kicked? Admins are just jealous.' : r.early ? 'Leaving early? Credits are credits.' : Chat.peak > 85 ? 'The lobby is in shambles. Beautiful work.' : Chat.peak > 35 ? 'They are starting to notice. Keep going.' : st.kills ? 'Nobody suspects a thing. Yet.' : 'Rough one. You know where to find me.';
     const rows = [
       ['Kills', `${st.kills} × ${U.fmt(M.def.cr * (M.mode.pay || 1))} CR${M.mode.pay > 1 ? ' (×' + M.mode.pay + ' ' + M.mode.tag + ' pay)' : ''}`, e.base],
       e.rounds > 0 ? ['Rounds won', `${M.roundsWon} × round bonus`, e.rounds] : null,
