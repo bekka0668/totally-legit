@@ -870,7 +870,7 @@ const CHAT = {
   gungame: ['why does he keep switching guns', 'he is speedrunning the arsenal', 'one more gun and he wins', 'STOP HIM BEFORE THE LAST GUN'],
   headsOnly: ['headshots only and he never misses', 'every bullet in the head', 'he is not even aiming at bodies'],
   moon: ['how is he jumping that high', 'moon gravity and aimbot is a crime', 'houston we have a cheater', 'one small step for cheaters'],
-  botKill: ['nice', 'got him', 'lol', 'ty'],
+  botKill: ['got one', 'easy', 'next', 'too slow bot', 'nice', 'got him', 'lol', 'ty'],
 };
 
 /* ---------------- BotGuard anticheat + admins ---------------- */
