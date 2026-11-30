@@ -1235,6 +1235,8 @@ const Match = {
       for (let i = 0; i < 40; i++) this.addPart(x + U.rand(-0.4, 0.4), y + U.rand(0.5, 2), z + U.rand(-0.4, 0.4), U.rand(-1.5, 1.5), U.rand(0, 1.5), U.rand(-1.5, 1.5), 0.09, [1, U.rand(0.35, 0.65), 0.1], U.rand(1.8, 3), 1.2, 0.1, 0, 0.01, 0.09);
     } else if (kind === 'balloons') {
       for (let i = 0; i < 9; i++) this.addPart(x + U.rand(-0.5, 0.5), y + U.rand(1, 2), z + U.rand(-0.5, 0.5), U.rand(-0.4, 0.4), U.rand(1.5, 3), U.rand(-0.4, 0.4), 0.28, U.hsv(Math.random(), 0.7, 1), U.rand(2.5, 3.5), -0.4, 0.3, 0);
+    } else if (kind === 'bubbles') {
+      for (let i = 0; i < 30; i++) this.addPart(x + U.rand(-0.4, 0.4), y + U.rand(0.3, 1.8), z + U.rand(-0.4, 0.4), U.rand(-0.5, 0.5), U.rand(0.8, 2), U.rand(-0.5, 0.5), U.rand(0.08, 0.18), [0.7, 0.9, 1], U.rand(1.2, 2.2), -0.8, 0.5, 0);
     } else if (kind === 'smoke') {
       for (let i = 0; i < 26; i++) this.addPart(x + U.rand(-0.4, 0.4), y + U.rand(0.3, 1.8), z + U.rand(-0.4, 0.4), U.rand(-0.5, 0.5), U.rand(0.3, 1.2), U.rand(-0.5, 0.5), U.rand(0.25, 0.45), [0.55, 0.57, 0.6], U.rand(1.4, 2.4), -0.6, 0, 0);
     } else if (kind === 'fireworks') {
