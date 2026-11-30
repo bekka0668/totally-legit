@@ -537,7 +537,7 @@ const MAPS = [
       '#S...#....S#',
       '############',
     ],
-    props: 'closet',
+    props: 'closet', chat: ['why is it just us two in here', 'this room is so small', 'rematch?', 'its like a closet but worse'],
   },
   {
     id: 'yard', name: 'Crate Yard', mode: 'FFA', blurb: 'Shipping crates, sunburnt concrete, three bots.',
