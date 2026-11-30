@@ -60,6 +60,10 @@ function drawCrosshair(c, x, y, xh, k) {
       case 'hline': {
         c.moveTo(x - gap - size * 1.4, y); c.lineTo(x - gap, y); c.moveTo(x + gap, y); c.lineTo(x + gap + size * 1.4, y); c.stroke(); return;
       }
+      case 'ttri': {
+        const r = gap + size * 0.6;
+        c.moveTo(x - r, y - r * 0.6); c.lineTo(x + r, y - r * 0.6); c.lineTo(x, y + r * 0.8); c.closePath(); c.stroke(); return;
+      }
       case 'arrow': {
         const s = size * 0.8;
         c.moveTo(x - s, y + gap); c.lineTo(x, y + gap + s); c.lineTo(x + s, y + gap); c.stroke();
