@@ -57,6 +57,9 @@ function drawCrosshair(c, x, y, xh, k) {
       case 'dring': {
         c.arc(x, y, gap + size * 0.35, 0, TAU); c.moveTo(x + gap + size * 0.8, y); c.arc(x, y, gap + size * 0.8, 0, TAU); c.stroke(); return;
       }
+      case 'hline': {
+        c.moveTo(x - gap - size * 1.4, y); c.lineTo(x - gap, y); c.moveTo(x + gap, y); c.lineTo(x + gap + size * 1.4, y); c.stroke(); return;
+      }
       case 'arrow': {
         const s = size * 0.8;
         c.moveTo(x - s, y + gap); c.lineTo(x, y + gap + s); c.lineTo(x + s, y + gap); c.stroke();
