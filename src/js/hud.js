@@ -50,6 +50,10 @@ function drawCrosshair(c, x, y, xh, k) {
         const s = size * 0.9;
         c.moveTo(x - s, y - gap - s); c.lineTo(x, y - gap * 0.3); c.lineTo(x + s, y - gap - s); c.stroke(); return;
       }
+      case 'fourdot': {
+        for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) { c.beginPath(); c.arc(x + dx * (gap + size * 0.5), y + dy * (gap + size * 0.5), th, 0, TAU); c.fill(); }
+        return;
+      }
       case 'arrow': {
         const s = size * 0.8;
         c.moveTo(x - s, y + gap); c.lineTo(x, y + gap + s); c.lineTo(x + s, y + gap); c.stroke();
