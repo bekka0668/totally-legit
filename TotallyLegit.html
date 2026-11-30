@@ -2089,6 +2089,8 @@ const RANK_XP = RANKS.map((_, i) => i === 0 ? 0 : Math.round(60 * Math.pow(1.62,
 /* ---------------- achievements ---------------- */
 const ACH = (id, name, desc, salt, test) => ({ id, name, desc, salt, test });
 const ACHIEVEMENTS = [
+  ACH('xnade500', 'Demolition Expert', 'Get 500 grenade kills.', 60, s => (s.nadeKills || 0) >= 500),
+  ACH('xjump250', 'Air Force', 'Get 250 jump-shot kills.', 50, s => (s.jumpKills || 0) >= 250),
   ACH('xboss50', 'Boss Farmer', 'Take down 50 raid bosses.', 80, s => (s.bosses || 0) >= 50),
   ACH('xjobs100', 'Workaholic', 'Finish 100 contracts.', 100, s => (s.contracts || 0) >= 100),
   ACH('xwaves5', 'Surfer', 'Get hit by 5 ban waves.', 25, s => (s.waves || 0) >= 5),
