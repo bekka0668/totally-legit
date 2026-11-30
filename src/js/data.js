@@ -1091,6 +1091,8 @@ const RANK_XP = RANKS.map((_, i) => i === 0 ? 0 : Math.round(60 * Math.pow(1.62,
 /* ---------------- achievements ---------------- */
 const ACH = (id, name, desc, salt, test) => ({ id, name, desc, salt, test });
 const ACHIEVEMENTS = [
+  ACH('xbans10', 'Repeat Offender', 'Get banned 10 times.', 20, s => (s.bans || 0) >= 10),
+  ACH('xkicked5', 'Escorted Out', 'Get kicked by admins 5 times.', 15, s => (s.adminKicks || 0) >= 5),
   ACH('owner', 'Untouchable', 'Buy Server Owner. BotGuard works for you now.', 100, () => !!Save.data.owned.sp6),
   ACH('m500', 'No Life', 'Play 500 matches.', 60, s => s.matches >= 500),
   ACH('w1000', 'Winning Is A Lifestyle', 'Win 1,000 matches.', 100, s => s.wins >= 1000),
