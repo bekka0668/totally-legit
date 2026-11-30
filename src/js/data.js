@@ -409,6 +409,7 @@ const KILLFX = [
   { id: 'bubbles', name: 'Bubble Bath', cost: 130, desc: 'Bots dissolve into floating bubbles.' },
   { id: 'stars', name: 'Seeing Stars', cost: 170, desc: 'Bots pop into a spray of little gold stars.' },
   { id: 'zap', name: 'Short Circuit', cost: 240, desc: 'Bots fizzle out in a burst of blue sparks.' },
+  { id: 'ink', name: 'Ink Splat', cost: 110, desc: 'Bots splatter into black ink blobs.' },
   { id: 'glitchfx', name: 'Desync', cost: 0, pass: true, desc: 'Bots smear sideways into cyan and magenta cubes. Bandit Pass only.' },
   { id: 'smoke', name: 'Logged Off', cost: 0, pass: true, desc: 'Bots puff into a slow grey cloud. Bandit Pass only.' },
 ];
