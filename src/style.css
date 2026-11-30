@@ -684,3 +684,5 @@ input[type="range"] { width: 100%; accent-color: var(--signal); }
 .fx-bubbles { background: radial-gradient(circle at 35% 40%, #bfe6ff 0 12%, transparent 13%), radial-gradient(circle at 62% 60%, #bfe6ff 0 16%, transparent 17%), #1a2a44; }
 
 .fx-stars { background: radial-gradient(circle at 30% 35%, #ffd23f 0 9%, transparent 10%), radial-gradient(circle at 65% 55%, #ffd23f 0 9%, transparent 10%), #241c08; }
+
+.fx-zap { background: linear-gradient(135deg, transparent 40%, #7ad7ff 40% 48%, transparent 48%), #0e1a2e; }
