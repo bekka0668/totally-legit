@@ -951,6 +951,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'Pay me in credits, tip me in salt.',
     "Undetected? Sure. Undetectable? Let's not get crazy.",
     "I don't sell cheats. I sell confidence.",
     "First one's cheap. They're always cheap at first.",
