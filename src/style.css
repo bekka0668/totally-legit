@@ -682,3 +682,5 @@ input[type="range"] { width: 100%; accent-color: var(--signal); }
 .fx-snowfx { background: radial-gradient(circle at 30% 30%, #fff 0 5%, transparent 6%), radial-gradient(circle at 65% 45%, #fff 0 5%, transparent 6%), radial-gradient(circle at 45% 70%, #fff 0 5%, transparent 6%), linear-gradient(#3a5a88, #1c2a44); }
 
 .fx-bubbles { background: radial-gradient(circle at 35% 40%, #bfe6ff 0 12%, transparent 13%), radial-gradient(circle at 62% 60%, #bfe6ff 0 16%, transparent 17%), #1a2a44; }
+
+.fx-stars { background: radial-gradient(circle at 30% 35%, #ffd23f 0 9%, transparent 10%), radial-gradient(circle at 65% 55%, #ffd23f 0 9%, transparent 10%), #241c08; }

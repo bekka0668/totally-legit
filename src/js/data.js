@@ -407,6 +407,7 @@ const KILLFX = [
   { id: 'leaves', name: 'Autumn', cost: 140, desc: 'Bots fall apart into drifting orange leaves.' },
   { id: 'balloons', name: 'Balloon Pop', cost: 180, desc: 'Bots float away as a bunch of balloons.' },
   { id: 'bubbles', name: 'Bubble Bath', cost: 130, desc: 'Bots dissolve into floating bubbles.' },
+  { id: 'stars', name: 'Seeing Stars', cost: 170, desc: 'Bots pop into a spray of little gold stars.' },
   { id: 'glitchfx', name: 'Desync', cost: 0, pass: true, desc: 'Bots smear sideways into cyan and magenta cubes. Bandit Pass only.' },
   { id: 'smoke', name: 'Logged Off', cost: 0, pass: true, desc: 'Bots puff into a slow grey cloud. Bandit Pass only.' },
 ];
