@@ -350,6 +350,8 @@ const SKINS = [
   { id: 'frost', name: 'Frostbite', cost: 260, c0: '#cfeaff', c1: '#3a6a9a', pat: 4, spec: 0.8 },
   { id: 'wood', name: 'Walnut', cost: 140, c0: '#7a4a2a', c1: '#3a2214', pat: 3, spec: 0.3 },
   { id: 'steel', name: 'Brushed Steel', cost: 210, c0: '#b8bec8', c1: '#6a707a', pat: 0, spec: 1.3 },
+  { id: 'pumpkin', name: 'Pumpkin Spice', cost: 190, c0: '#ff7a1a', c1: '#2a1406', pat: 3, spec: 0.4 },
+  { id: 'mintchoc', name: 'Mint Choc Chip', cost: 230, c0: '#a8f0d0', c1: '#3a2214', pat: 4, spec: 0.4 },
   // Bandit Pass exclusives
   { id: 'p_static', name: 'Static Noise', cost: 0, pass: true, c0: '#d9dde4', c1: '#2a2d33', pat: 6, spec: 0.4 },
   { id: 'p_sunset', name: 'Rooftop Sunset', cost: 0, pass: true, c0: '#ff9b6a', c1: '#5b2a6e', pat: 0, spec: 0.8 },
