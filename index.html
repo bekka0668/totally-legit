@@ -1371,6 +1371,7 @@ const XHAIRS = [
   { id: 'triangle', name: 'Triforce-ish', cost: 120 },
   { id: 'plus', name: 'Thicc Plus', cost: 50 },
   { id: 'arrow', name: 'Down Arrow', cost: 70 },
+  { id: 'dring', name: 'Double Ring', cost: 90 },
   { id: 'fourdot', name: 'Four Dots', cost: 60 },
   { id: 'vee', name: 'Vee', cost: 65 },
   { id: 'dotring', name: 'Dot Ring', cost: 55 },
@@ -6605,6 +6606,9 @@ function drawCrosshair(c, x, y, xh, k) {
       case 'fourdot': {
         for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) { c.beginPath(); c.arc(x + dx * (gap + size * 0.5), y + dy * (gap + size * 0.5), th, 0, TAU); c.fill(); }
         return;
+      }
+      case 'dring': {
+        c.arc(x, y, gap + size * 0.35, 0, TAU); c.moveTo(x + gap + size * 0.8, y); c.arc(x, y, gap + size * 0.8, 0, TAU); c.stroke(); return;
       }
       case 'arrow': {
         const s = size * 0.8;
