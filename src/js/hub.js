@@ -445,6 +445,7 @@ const Hub = {
       ['Reports against you', U.fmt(s.reports)], ['Rage quits caused', U.fmt(s.ragequits)], ['Peak suspicion', s.peakSus + '%'], ['Time played', fmtDur(s.playTime)],
       ['Solo vs Squad wins', U.fmt((s.modeWins || {}).squad || 0)], ['Clutch series won', U.fmt((s.modeWins || {}).clutch || 0)],
       ['Rounds won', U.fmt(s.roundsWon || 0)], ['Team wins · teammate kills', U.fmt((s.modeWins || {}).tdm || 0) + ' · ' + U.fmt(s.allyKills || 0)],
+      ['Accuracy', s.shots ? Math.round(Math.min(1, s.hits / s.shots) * 100) + '%' : '0%'],
       ['Best multi-kill', U.fmt(s.bestMulti || 0)],
       ['Kills per match', s.matches ? (s.kills / s.matches).toFixed(1) : '0'],
       ['Win rate', s.matches ? Math.round(s.wins / s.matches * 100) + '%' : '0%'],
