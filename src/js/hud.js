@@ -64,6 +64,11 @@ function drawCrosshair(c, x, y, xh, k) {
         const r = gap + size * 0.6;
         c.moveTo(x - r, y - r * 0.6); c.lineTo(x + r, y - r * 0.6); c.lineTo(x, y + r * 0.8); c.closePath(); c.stroke(); return;
       }
+      case 'cornerx': {
+        const r = gap + size * 0.6, l = size * 0.45;
+        for (const [sx, sy] of [[1, 1], [1, -1], [-1, 1], [-1, -1]]) { c.moveTo(x + sx * r, y + sy * (r - l)); c.lineTo(x + sx * r, y + sy * r); c.lineTo(x + sx * (r - l), y + sy * r); }
+        c.stroke(); return;
+      }
       case 'arrow': {
         const s = size * 0.8;
         c.moveTo(x - s, y + gap); c.lineTo(x, y + gap + s); c.lineTo(x + s, y + gap); c.stroke();
