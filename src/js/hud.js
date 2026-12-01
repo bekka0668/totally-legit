@@ -74,6 +74,11 @@ function drawCrosshair(c, x, y, xh, k) {
         c.moveTo(x, y - gap - size); c.lineTo(x, y - gap); c.moveTo(x, y + gap); c.lineTo(x, y + gap + size); c.stroke();
         c.beginPath(); c.arc(x, y, gap * 0.6 + 1, 0, TAU); c.stroke(); return;
       }
+      case 'wings': {
+        const s = size;
+        c.moveTo(x - gap, y); c.lineTo(x - gap - s, y - s * 0.4); c.moveTo(x + gap, y); c.lineTo(x + gap + s, y - s * 0.4);
+        c.moveTo(x - gap, y); c.lineTo(x - gap - s, y + s * 0.4); c.moveTo(x + gap, y); c.lineTo(x + gap + s, y + s * 0.4); c.stroke(); return;
+      }
       case 'arrow': {
         const s = size * 0.8;
         c.moveTo(x - s, y + gap); c.lineTo(x, y + gap + s); c.lineTo(x + s, y + gap); c.stroke();
