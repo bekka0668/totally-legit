@@ -692,3 +692,5 @@ input[type="range"] { width: 100%; accent-color: var(--signal); }
 .fx-feathers { background: radial-gradient(ellipse at 40% 40%, #fff 0 14%, transparent 15%), radial-gradient(ellipse at 62% 62%, #fff 0 12%, transparent 13%), #2a3346; }
 
 .fx-sparkle { background: repeating-conic-gradient(#ff5d9e 0 10%, #ffd23f 0 20%, #43d9ff 0 30%) 0 0 / 10px 10px; }
+
+.fx-bricks { background: linear-gradient(90deg, #ff3a3a 0 25%, #3a7aff 25% 50%, #ffd23a 50% 75%, #3acc5a 75%); }
