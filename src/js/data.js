@@ -868,6 +868,7 @@ const BOT_NAMES = [
   'Daily_Grinder', 'Nade_Spammer', 'Camper_Van', 'Rage_Bait', 'Gg_Ez_Greg', 'Report_Bot', 'Uninstall_Ursula', 'Hotkey_Hal',
   'Spawn_Peeker', 'Ctrl_Alt_Deb', 'Keyboard_Kate', 'Lag_Lord_Lenny', 'Mouse_Acceleration', 'Afk_Albert', 'Respawn_Rosa', 'Bunny_Hopper',
   'Quick_Scope_Quinn', 'Noob_Tube', 'Ping_999', 'Couch_Potato', 'Tilted_Tom', 'Patch_Day_Pat',
+  'Ranked_Rhonda', 'Grind_Grant', 'Shroud_Wannabe', 'Ez_Clap_Eddie',
   'Pixel_Paula', 'Hitbox_Harry', 'Desync_Dina', 'Lucky_Lars',
   'Dpi_Dave', 'Afk_Annie', 'Rush_B_Ricky', 'Silent_Sam',
   'Frame_Perfect', 'Spray_Control', 'Peek_Freak', 'Backpack_Bob',
