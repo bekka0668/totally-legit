@@ -2131,6 +2131,8 @@ const RANK_XP = RANKS.map((_, i) => i === 0 ? 0 : Math.round(60 * Math.pow(1.62,
 /* ---------------- achievements ---------------- */
 const ACH = (id, name, desc, salt, test) => ({ id, name, desc, salt, test });
 const ACHIEVEMENTS = [
+  ACH('xnoscope100', 'Scope Is Optional', 'Get 100 no-scope kills.', 50, s => (s.noScopes || 0) >= 100),
+  ACH('xxbow500', 'Robin Hood', 'Get 500 crossbow kills.', 60, s => (s.xbowKills || 0) >= 500),
   ACH('xmarket50', 'Black Friday Every Day', 'Buy 50 black market deals.', 50, s => (s.marketBuys || 0) >= 50),
   ACH('xdaily50', 'Punch Card', 'Finish 50 daily jobs.', 60, s => (s.dailiesDone || 0) >= 50),
   ACH('xbounty100', 'Most Wanted Hunter', 'Claim 100 bounties.', 60, s => (s.bounties || 0) >= 100),
