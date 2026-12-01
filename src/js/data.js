@@ -783,7 +783,7 @@ const MAPS = [
     pat: { floor: 14, wall: 10 },
     env: { zenith: '#070c24', horizon: '#33406e', sun: [-0.3, -0.9, 0.3], sunCol: '#aab8ff', sky: '#4d5a8c', gnd: '#3e3528', fog: '#232b4d', fogDen: 0.012, stars: 1, clouds: 0.15 },
     layout: genColosseum(),
-    props: 'colosseum',
+    props: 'colosseum', chat: ['are you not entertained', 'the crowd is silent', 'this arena is huge'],
   },
   {
     id: 'volcano', name: 'Volcano Lab', mode: 'FFA', blurb: 'A secret lab inside a volcano. Twenty-four bots. Do not touch the glowing stuff.',
