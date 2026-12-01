@@ -878,7 +878,7 @@ const CHAT = {
   respGG: ['gg go next', 'gg but you know what you did', 'ggs', 'gg', 'gg wp', 'gg i guess', 'no gg from me', 'gg cheater'],
   respEZ: ['bro typed ez', 'ez with cheats', 'REPORTED AGAIN', 'you need help', 'not ez when you pay for it'],
   respSorry: ['apology not accepted', 'then turn it off', 'sure you are', 'sorry wont fix it'],
-  respHi: ['hi', 'hey', 'hello', 'yo'],
+  respHi: ['hey there', 'welcome', 'hiya', 'hi', 'hey', 'hello', 'yo'],
   respHiSus: ['hello cheater', 'dont talk to me', 'no'],
   respOther: ['ok and?', 'nobody is reading this', 'type less shoot more', 'what', 'nobody asked', 'ok', '?', 'lol', 'who asked', 'cool story'],
   join: ['sup nerds', 'did i miss the cheater', 'here for the drama', 'hi', 'what did i miss', 'why is everyone mad', 'yo', 'who is the cheater', 'hello', 'oh no not this guy again', 'is it safe to join', 'why is the lobby on fire'],
