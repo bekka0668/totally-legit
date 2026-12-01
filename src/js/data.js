@@ -980,6 +980,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'Detection is a state of mind. So is a ban, technically.',
     'My accountant is also a raccoon. Do not ask questions.',
     'Pay me in credits, tip me in salt.',
     "Undetected? Sure. Undetectable? Let's not get crazy.",
