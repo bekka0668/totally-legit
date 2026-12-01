@@ -630,7 +630,7 @@ const MAPS = [
       '#S......P.......S#',
       '##################',
     ],
-    props: 'court',
+    props: 'court', chat: ['who put a fountain here', 'the hedges are too tall', 'nice garden though'],
   },
   {
     id: 'snow', name: 'Snowed In', mode: 'FFA', blurb: 'An arctic outpost buried in drifts. Seven bots, cold hands.',
