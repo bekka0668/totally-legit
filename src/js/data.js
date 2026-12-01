@@ -953,6 +953,7 @@ CHAT.revenged = ['ok we are even', 'revenge? really?', 'fine, one each', 'you he
 CHAT.panic = ['wait he stopped hitting everything', 'oh now he misses?', 'he turned it off when the admin came lol', 'suddenly legit'];
 
 const SERVER_LINES = [
+  'Reports are processed in the order they are ignored.',
   'Reminder: the BotGuard logo is not a real security certificate.',
   "Today's most reported player: you. Congratulations.",
   'Server uptime: 9999 days. Admin uptime: 4 minutes.',
