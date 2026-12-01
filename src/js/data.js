@@ -868,7 +868,7 @@ const CHAT = {
   spin: ['bro is a ceiling fan', 'he is doing 360s on purpose', 'helicopter mode', 'HE IS SPINNING', 'why is he spinning', 'spinbot lmao', 'bro is a beyblade', 'he shot me without looking'],
   speed: ['did he just lap me', 'bro is on rollerblades', 'speed demon', 'speedhack', 'how is he so fast', 'bro is on 5 energy drinks', 'he is zooming', 'nobody moves that fast'],
   freeze: ['my screen froze', 'did the server just pause', 'i was mid jump', 'LAG??', 'i cant move', 'server is lagging', 'why did everyone freeze', 'bro froze the server', 'ping spike?'],
-  blink: ['he TELEPORTED', 'teleport hack', 'he just appeared behind me', 'how is he behind me', 'nothing personal kid'],
+  blink: ['he blinked behind me', 'where did he even come from', 'teleporting is not a strat', 'he TELEPORTED', 'teleport hack', 'he just appeared behind me', 'how is he behind me', 'nothing personal kid'],
   popper: ['why did i explode', 'CONFETTI??', 'what was that', 'he is blowing people up', 'party poppers??'],
   reflect: ['i died shooting HIM', 'how did i die', 'my bullets came back', 'reflect hack??'],
   multi: ['three in one second??', 'he cleared the whole room', 'that was a montage clip', 'bro got 3 in a second', 'how', 'multikill with that?', 'ok that is not normal'],
