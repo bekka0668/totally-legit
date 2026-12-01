@@ -867,7 +867,7 @@ const CHAT = {
   snap: ['the flick was instant', 'his mouse teleports', 'that was 0 ms', 'that snap lmao', 'his crosshair teleported', 'aimlock', 'bro snapped 180', 'that flick was not human', 'aimbot 100%'],
   spin: ['bro is a ceiling fan', 'he is doing 360s on purpose', 'helicopter mode', 'HE IS SPINNING', 'why is he spinning', 'spinbot lmao', 'bro is a beyblade', 'he shot me without looking'],
   speed: ['did he just lap me', 'bro is on rollerblades', 'speed demon', 'speedhack', 'how is he so fast', 'bro is on 5 energy drinks', 'he is zooming', 'nobody moves that fast'],
-  freeze: ['LAG??', 'i cant move', 'server is lagging', 'why did everyone freeze', 'bro froze the server', 'ping spike?'],
+  freeze: ['my screen froze', 'did the server just pause', 'i was mid jump', 'LAG??', 'i cant move', 'server is lagging', 'why did everyone freeze', 'bro froze the server', 'ping spike?'],
   blink: ['he TELEPORTED', 'teleport hack', 'he just appeared behind me', 'how is he behind me', 'nothing personal kid'],
   popper: ['why did i explode', 'CONFETTI??', 'what was that', 'he is blowing people up', 'party poppers??'],
   reflect: ['i died shooting HIM', 'how did i die', 'my bullets came back', 'reflect hack??'],
