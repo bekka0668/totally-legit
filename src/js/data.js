@@ -803,7 +803,7 @@ const MAPS = [
     pat: { floor: 12, wall: 16 },
     env: { zenith: '#05020f', horizon: '#4b1366', sun: [0.3, -0.8, -0.5], sunCol: '#c7a6ff', sky: '#5b3b8c', gnd: '#1a0f2e', fog: '#2a0d3d', fogDen: 0.014, stars: 1, clouds: 0 },
     layout: genMega(),
-    props: 'mega',
+    props: 'mega', chat: ['there are SO many of us', 'i cant find anyone i know', 'the neon hurts my eyes'],
   },
   {
     id: 'moon', name: 'Moon Base', mode: 'FFA', blurb: 'Low gravity, forty bots, and nobody up here to read the reports.',
