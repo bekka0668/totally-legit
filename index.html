@@ -702,6 +702,8 @@ input[type="range"] { width: 100%; accent-color: var(--signal); }
 
 .fx-feathers { background: radial-gradient(ellipse at 40% 40%, #fff 0 14%, transparent 15%), radial-gradient(ellipse at 62% 62%, #fff 0 12%, transparent 13%), #2a3346; }
 
+.fx-sparkle { background: repeating-conic-gradient(#ff5d9e 0 10%, #ffd23f 0 20%, #43d9ff 0 30%) 0 0 / 10px 10px; }
+
 </style>
 </head>
 <body>
@@ -1429,6 +1431,7 @@ const KILLFX = [
   { id: 'zap', name: 'Short Circuit', cost: 240, desc: 'Bots fizzle out in a burst of blue sparks.' },
   { id: 'ink', name: 'Ink Splat', cost: 110, desc: 'Bots splatter into black ink blobs.' },
   { id: 'feathers', name: 'Pillow Fight', cost: 150, desc: 'Bots burst into a cloud of white feathers.' },
+  { id: 'sparkle', name: 'Glitter Bomb', cost: 280, desc: 'Bots explode into rainbow glitter that hangs in the air.' },
   { id: 'glitchfx', name: 'Desync', cost: 0, pass: true, desc: 'Bots smear sideways into cyan and magenta cubes. Bandit Pass only.' },
   { id: 'smoke', name: 'Logged Off', cost: 0, pass: true, desc: 'Bots puff into a slow grey cloud. Bandit Pass only.' },
 ];
@@ -5381,6 +5384,8 @@ const Match = {
       for (let i = 0; i < 26; i++) this.addPart(x, y + 1.1, z, U.rand(-3, 3), U.rand(1, 4), U.rand(-3, 3), U.rand(0.1, 0.2), [0.05, 0.05, 0.08], U.rand(1.5, 2.5), 12, 0, 0.1, 0.02, 0.15);
     } else if (kind === 'feathers') {
       for (let i = 0; i < 34; i++) this.addPart(x + U.rand(-0.3, 0.3), y + U.rand(0.8, 1.8), z + U.rand(-0.3, 0.3), U.rand(-2, 2), U.rand(0.5, 2.5), U.rand(-2, 2), 0.1, [0.97, 0.97, 0.95], U.rand(2, 3.2), 0.9, 0.2, 0, 0.01, 0.12);
+    } else if (kind === 'sparkle') {
+      for (let i = 0; i < 70; i++) this.addPart(x + U.rand(-0.5, 0.5), y + U.rand(0.3, 2), z + U.rand(-0.5, 0.5), U.rand(-1, 1), U.rand(0, 1.5), U.rand(-1, 1), 0.04, U.hsv(Math.random(), 0.6, 1), U.rand(1.5, 2.8), 0.3, 1, 0);
     } else if (kind === 'smoke') {
       for (let i = 0; i < 26; i++) this.addPart(x + U.rand(-0.4, 0.4), y + U.rand(0.3, 1.8), z + U.rand(-0.4, 0.4), U.rand(-0.5, 0.5), U.rand(0.3, 1.2), U.rand(-0.5, 0.5), U.rand(0.25, 0.45), [0.55, 0.57, 0.6], U.rand(1.4, 2.4), -0.6, 0, 0);
     } else if (kind === 'fireworks') {

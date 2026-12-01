@@ -429,6 +429,7 @@ const KILLFX = [
   { id: 'zap', name: 'Short Circuit', cost: 240, desc: 'Bots fizzle out in a burst of blue sparks.' },
   { id: 'ink', name: 'Ink Splat', cost: 110, desc: 'Bots splatter into black ink blobs.' },
   { id: 'feathers', name: 'Pillow Fight', cost: 150, desc: 'Bots burst into a cloud of white feathers.' },
+  { id: 'sparkle', name: 'Glitter Bomb', cost: 280, desc: 'Bots explode into rainbow glitter that hangs in the air.' },
   { id: 'glitchfx', name: 'Desync', cost: 0, pass: true, desc: 'Bots smear sideways into cyan and magenta cubes. Bandit Pass only.' },
   { id: 'smoke', name: 'Logged Off', cost: 0, pass: true, desc: 'Bots puff into a slow grey cloud. Bandit Pass only.' },
 ];
