@@ -448,6 +448,7 @@ const Hub = {
       ['Accuracy', s.shots ? Math.round(Math.min(1, s.hits / s.shots) * 100) + '%' : '0%'],
       ['Credits per match', U.fmt(s.matches ? s.crEarned / s.matches : 0)],
       ['Salt per match', U.fmt(s.matches ? s.saltEarned / s.matches : 0)],
+      ['Deaths per match', s.matches ? (s.deaths / s.matches).toFixed(1) : '0'],
       ['Best multi-kill', U.fmt(s.bestMulti || 0)],
       ['Kills per match', s.matches ? (s.kills / s.matches).toFixed(1) : '0'],
       ['Win rate', s.matches ? Math.round(s.wins / s.matches * 100) + '%' : '0%'],
