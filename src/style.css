@@ -694,3 +694,5 @@ input[type="range"] { width: 100%; accent-color: var(--signal); }
 .fx-sparkle { background: repeating-conic-gradient(#ff5d9e 0 10%, #ffd23f 0 20%, #43d9ff 0 30%) 0 0 / 10px 10px; }
 
 .fx-bricks { background: linear-gradient(90deg, #ff3a3a 0 25%, #3a7aff 25% 50%, #ffd23a 50% 75%, #3acc5a 75%); }
+
+.fx-lightning { background: linear-gradient(160deg, transparent 45%, #e6f0ff 45% 52%, transparent 52%), #141a2e; }
