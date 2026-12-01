@@ -7791,6 +7791,7 @@ const Hub = {
       ['Salt per match', U.fmt(s.matches ? s.saltEarned / s.matches : 0)],
       ['Deaths per match', s.matches ? (s.deaths / s.matches).toFixed(1) : '0'],
       ['Reports per match', U.fmt(s.matches ? s.reports / s.matches : 0)],
+      ['Total XP', U.fmt(s.xp || 0)],
       ['Best multi-kill', U.fmt(s.bestMulti || 0)],
       ['Kills per match', s.matches ? (s.kills / s.matches).toFixed(1) : '0'],
       ['Win rate', s.matches ? Math.round(s.wins / s.matches * 100) + '%' : '0%'],
