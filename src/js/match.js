@@ -1243,6 +1243,8 @@ const Match = {
       for (let i = 0; i < 40; i++) this.addPart(x + U.rand(-0.3, 0.3), y + U.rand(0.4, 1.8), z + U.rand(-0.3, 0.3), U.rand(-6, 6), U.rand(-1, 4), U.rand(-6, 6), 0.05, [0.5, 0.85, 1], U.rand(0.3, 0.7), 4, 1, 0.4);
     } else if (kind === 'ink') {
       for (let i = 0; i < 26; i++) this.addPart(x, y + 1.1, z, U.rand(-3, 3), U.rand(1, 4), U.rand(-3, 3), U.rand(0.1, 0.2), [0.05, 0.05, 0.08], U.rand(1.5, 2.5), 12, 0, 0.1, 0.02, 0.15);
+    } else if (kind === 'feathers') {
+      for (let i = 0; i < 34; i++) this.addPart(x + U.rand(-0.3, 0.3), y + U.rand(0.8, 1.8), z + U.rand(-0.3, 0.3), U.rand(-2, 2), U.rand(0.5, 2.5), U.rand(-2, 2), 0.1, [0.97, 0.97, 0.95], U.rand(2, 3.2), 0.9, 0.2, 0, 0.01, 0.12);
     } else if (kind === 'smoke') {
       for (let i = 0; i < 26; i++) this.addPart(x + U.rand(-0.4, 0.4), y + U.rand(0.3, 1.8), z + U.rand(-0.4, 0.4), U.rand(-0.5, 0.5), U.rand(0.3, 1.2), U.rand(-0.5, 0.5), U.rand(0.25, 0.45), [0.55, 0.57, 0.6], U.rand(1.4, 2.4), -0.6, 0, 0);
     } else if (kind === 'fireworks') {
