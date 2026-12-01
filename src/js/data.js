@@ -1125,6 +1125,8 @@ const RANK_XP = RANKS.map((_, i) => i === 0 ? 0 : Math.round(60 * Math.pow(1.62,
 /* ---------------- achievements ---------------- */
 const ACH = (id, name, desc, salt, test) => ({ id, name, desc, salt, test });
 const ACHIEVEMENTS = [
+  ACH('xstyle5k', 'Fashion Week', 'Score 5,000 style points in one match.', 60, s => (s.bestStyle || 0) >= 5000),
+  ACH('xmulti8', 'Clean Sweep', 'Get an 8-kill multi-kill.', 60, s => (s.bestMulti || 0) >= 8),
   ACH('xkick200', 'Banhammer', 'Kick 200 bots as Fake Admin.', 60, s => (s.kicks || 0) >= 200),
   ACH('xcalls100', 'Air Support', 'Call in 100 killstreak rewards.', 50, s => (s.streakCalls || 0) >= 100),
   ACH('xadmins50', 'Admin Whisperer', 'Fool 50 admins.', 60, s => (s.adminsSurvived || 0) >= 50),
