@@ -2131,6 +2131,8 @@ const RANK_XP = RANKS.map((_, i) => i === 0 ? 0 : Math.round(60 * Math.pow(1.62,
 /* ---------------- achievements ---------------- */
 const ACH = (id, name, desc, salt, test) => ({ id, name, desc, salt, test });
 const ACHIEVEMENTS = [
+  ACH('xkick200', 'Banhammer', 'Kick 200 bots as Fake Admin.', 60, s => (s.kicks || 0) >= 200),
+  ACH('xcalls100', 'Air Support', 'Call in 100 killstreak rewards.', 50, s => (s.streakCalls || 0) >= 100),
   ACH('xadmins50', 'Admin Whisperer', 'Fool 50 admins.', 60, s => (s.adminsSurvived || 0) >= 50),
   ACH('xbribe25', 'Expense Account', 'Bribe 25 admins.', 40, s => (s.bribes || 0) >= 25),
   ACH('xnoscope100', 'Scope Is Optional', 'Get 100 no-scope kills.', 50, s => (s.noScopes || 0) >= 100),
