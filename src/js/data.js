@@ -876,7 +876,7 @@ const CHAT = {
   respAdmit: ['he really just said it', 'confession accepted', 'admins read that', 'HE ADMITTED IT', 'screenshotted', 'lmao he said it', 'admitted it', 'thanks for confirming'],
   respLegit: ['legit my foot', 'your aim says otherwise', 'ok mr legit', 'sure buddy', 'yeah right', 'and i am the pope', 'totally legit huh', 'sure you are', 'lol ok'],
   respGG: ['gg go next', 'gg but you know what you did', 'ggs', 'gg', 'gg wp', 'gg i guess', 'no gg from me', 'gg cheater'],
-  respEZ: ['bro typed ez', 'ez with cheats', 'REPORTED AGAIN', 'you need help', 'not ez when you pay for it'],
+  respEZ: ['ez for you because of cheats', 'typing ez with walls on lol', 'bro typed ez', 'ez with cheats', 'REPORTED AGAIN', 'you need help', 'not ez when you pay for it'],
   respSorry: ['apology not accepted', 'then turn it off', 'sure you are', 'sorry wont fix it'],
   respHi: ['hey there', 'welcome', 'hiya', 'hi', 'hey', 'hello', 'yo'],
   respHiSus: ['hello cheater', 'dont talk to me', 'no'],
