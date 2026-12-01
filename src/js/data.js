@@ -1047,7 +1047,7 @@ Object.assign(CHAT, {
   clutchLost: ['how did he clutch that', 'ACE??', 'he killed all of us', 'that round was not legit', 'we lost to ONE guy'],
   clutchWon: ['ez round', 'got him', 'round is ours', 'nice try solo', 'too easy'],
   teamGreet: ['gl team', 'lets win this', 'stick together blue', 'who is carrying', 'ok team, focus up'],
-  allyNice: ['nice', 'carry us', 'this guy is insane', 'stay with him', 'i am following you', 'MVP', 'ok you play, i watch'],
+  allyNice: ['you are cracked teammate', 'best duo ever', 'keep carrying', 'nice', 'carry us', 'this guy is insane', 'stay with him', 'i am following you', 'MVP', 'ok you play, i watch'],
   allySus: ['ngl he might be cheating... but he is on our team', 'report? nah he is carrying', 'i saw nothing', 'he is just good, leave him alone', 'who cares, we are winning'],
   foeTeam: ['their team has a cheater', 'blue has walls', 'switch teams', 'report the guy on blue', 'kick the blue guy'],
 });
