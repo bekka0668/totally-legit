@@ -1041,7 +1041,7 @@ function matchupLabel(map, modeId, extraBots) {
 
 Object.assign(CHAT, {
   squadGreet: ['{n} on 1 lol', 'lets get him', 'focus the solo guy', 'ez win boys', 'gl solo', 'stick together', 'we got this', 'he is alone lol'],
-  squadSpot: ['he is here', 'spotted', 'on me', 'pushing him', 'found him', 'rotate to me', 'he is by the crates', 'follow me'],
+  squadSpot: ['he is on the left', 'behind the pillar', 'he went upstairs', 'he is here', 'spotted', 'on me', 'pushing him', 'found him', 'rotate to me', 'he is by the crates', 'follow me'],
   squadLosing: ['HOW IS HE WINNING 1V{n}', 'we have more people', 'he is the final boss', 'bro is solo and winning', 'we need backup', 'all of us vs him and we are losing'],
   lastBot: ['just me left', 'ok 1v1 me', 'i got this', 'where did everyone go', 'help', 'great, its on me again'],
   clutchLost: ['how did he clutch that', 'ACE??', 'he killed all of us', 'that round was not legit', 'we lost to ONE guy'],
