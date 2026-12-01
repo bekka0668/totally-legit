@@ -763,7 +763,7 @@ const MAPS = [
       '#S.....h..P...h.....S#',
       '######################',
     ],
-    props: 'roofs',
+    props: 'roofs', chat: ['dont fall off', 'nice sunset', 'i can see my house from here'],
   },
   {
     id: 'desert', name: 'Desert Ruins', mode: 'FFA', blurb: 'Broken walls, burning sand, fourteen bots and no shade.',
