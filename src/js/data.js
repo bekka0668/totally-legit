@@ -682,7 +682,7 @@ const MAPS = [
       '#S........P.........S#',
       '######################',
     ],
-    props: 'warehouse',
+    props: 'warehouse', chat: ['the lights keep flickering', 'which shelf are you on', 'smells like cardboard'],
   },
   {
     id: 'arcade', name: 'Neon Arcade', mode: 'FFA', blurb: 'Cabinets, carpet and a prize counter. Nine bots, insert coin.',
