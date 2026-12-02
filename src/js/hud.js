@@ -82,6 +82,10 @@ function drawCrosshair(c, x, y, xh, k) {
       case 'pip': {
         c.fillRect(x - th, y - th, th * 2, th * 2); return;
       }
+      case 'tribar': {
+        c.moveTo(x - gap - size, y); c.lineTo(x - gap, y); c.moveTo(x + gap, y); c.lineTo(x + gap + size, y);
+        c.moveTo(x, y - gap); c.lineTo(x, y - gap - size); c.stroke(); return;
+      }
       case 'arrow': {
         const s = size * 0.8;
         c.moveTo(x - s, y + gap); c.lineTo(x, y + gap + s); c.lineTo(x + s, y + gap); c.stroke();
