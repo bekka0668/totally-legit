@@ -1004,6 +1004,7 @@ CHAT.revenged = ['ok we are even', 'revenge? really?', 'fine, one each', 'you he
 CHAT.panic = ['wait he stopped hitting everything', 'oh now he misses?', 'he turned it off when the admin came lol', 'suddenly legit'];
 
 const SERVER_LINES = [
+  'Please do not feed the bots.',
   'Cheaters detected: yes. Action taken: no.',
   'Server tickrate: whatever the raccoon can manage.',
   'The admin has read your report. Just kidding.',
