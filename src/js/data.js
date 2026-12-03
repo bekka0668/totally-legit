@@ -375,6 +375,7 @@ const SKINS = [
   { id: 'y_slate', name: 'Slate', cost: 90, c0: '#5a6470', c1: '#2a3038', pat: 0, spec: 0.4 },
   { id: 'y_ruby', name: 'Ruby', cost: 310, c0: '#d0123a', c1: '#4a0614', pat: 13, spec: 1.2 },
   { id: 'y_emerald', name: 'Emerald', cost: 310, c0: '#12b05a', c1: '#063a1e', pat: 13, spec: 1.2 },
+  { id: 'y_sapphire', name: 'Sapphire', cost: 310, c0: '#1a4ad0', c1: '#06143a', pat: 13, spec: 1.2 },
   // Bandit Pass exclusives
   { id: 'p_static', name: 'Static Noise', cost: 0, pass: true, c0: '#d9dde4', c1: '#2a2d33', pat: 6, spec: 0.4 },
   { id: 'p_sunset', name: 'Rooftop Sunset', cost: 0, pass: true, c0: '#ff9b6a', c1: '#5b2a6e', pat: 0, spec: 0.8 },
