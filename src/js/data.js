@@ -916,7 +916,7 @@ const CHAT = {
   laser: ['A LASER FROM SPACE', 'what is that beam', 'orbital??', 'he has a satellite', 'i just got deleted from orbit'],
   nuke: ['THE WHOLE SERVER DIED', 'did he just delete us', 'everyone died at once', 'what. just. happened.', 'i am calling the developers', 'ctrl alt delete??'],
   bounty: ['why is there a price on my head', 'stop hunting me', 'i am not the bounty, he is', 'why does everyone want me dead'],
-  bossGreet: ['FEAR ME', 'i am the raid boss', 'bring it, tiny', 'i was trained on 10000 matches', 'you cannot aim. i can.'],
+  bossGreet: ['i have three health bars', 'kneel', 'FEAR ME', 'i am the raid boss', 'bring it, tiny', 'i was trained on 10000 matches', 'you cannot aim. i can.'],
   bossHurt: ['that tickles', 'ow', 'stop that', 'my health bar!', 'you will pay for that', 'minions, help!'],
   bossDown: ['i... have been... patched out', 'impossible', 'tell my creators... i tried', 'gg i guess'],
   gungame: ['why does he keep switching guns', 'he is speedrunning the arsenal', 'one more gun and he wins', 'STOP HIM BEFORE THE LAST GUN'],
