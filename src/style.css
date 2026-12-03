@@ -702,3 +702,5 @@ input[type="range"] { width: 100%; accent-color: var(--signal); }
 .fx-y_gold { background: radial-gradient(circle at 40% 45%, #ffd23f 0 14%, transparent 15%), radial-gradient(circle at 62% 60%, #ffd23f 0 10%, transparent 11%), #161c2e; }
 
 .fx-y_void { background: radial-gradient(circle at 40% 45%, #6a2aff 0 14%, transparent 15%), radial-gradient(circle at 62% 60%, #6a2aff 0 10%, transparent 11%), #161c2e; }
+
+.fx-y_ash { background: radial-gradient(circle at 40% 45%, #73737a 0 14%, transparent 15%), radial-gradient(circle at 62% 60%, #73737a 0 10%, transparent 11%), #161c2e; }

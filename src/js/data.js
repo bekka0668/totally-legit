@@ -466,6 +466,7 @@ const KILLFX = [
   { id: 'y_mint', name: 'Mint Burst', cost: 120, desc: 'A cool burst of mint-green shards.' },
   { id: 'y_gold', name: 'Gold Rush', cost: 260, desc: 'A fountain of gold flakes.' },
   { id: 'y_void', name: 'Into The Void', cost: 300, desc: 'Dark purple motes that drift upward.' },
+  { id: 'y_ash', name: 'Ashes', cost: 90, desc: 'Grey ash that floats down slowly.' },
   { id: 'glitchfx', name: 'Desync', cost: 0, pass: true, desc: 'Bots smear sideways into cyan and magenta cubes. Bandit Pass only.' },
   { id: 'smoke', name: 'Logged Off', cost: 0, pass: true, desc: 'Bots puff into a slow grey cloud. Bandit Pass only.' },
 ];
