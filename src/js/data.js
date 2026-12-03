@@ -1004,6 +1004,7 @@ CHAT.revenged = ['ok we are even', 'revenge? really?', 'fine, one each', 'you he
 CHAT.panic = ['wait he stopped hitting everything', 'oh now he misses?', 'he turned it off when the admin came lol', 'suddenly legit'];
 
 const SERVER_LINES = [
+  'New record: 0 bans issued by humans today.',
   'Reminder: drink water between rage quits.',
   'This message is sponsored by nobody.',
   "Free respawns for everyone. Admin's treat.",
