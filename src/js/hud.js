@@ -116,6 +116,10 @@ function drawCrosshair(c, x, y, xh, k) {
         c.moveTo(x, y - r); c.lineTo(x + r, y); c.lineTo(x, y + r); c.lineTo(x - r, y); c.closePath(); c.stroke();
         c.beginPath(); c.arc(x, y, th, 0, TAU); c.fill(); return;
       }
+      case 'y_sdot': {
+        const h = gap + size * 0.4;
+        c.strokeRect(x - h, y - h, h * 2, h * 2); c.beginPath(); c.arc(x, y, th, 0, TAU); c.fill(); return;
+      }
       case 'arrow': {
         const s = size * 0.8;
         c.moveTo(x - s, y + gap); c.lineTo(x, y + gap + s); c.lineTo(x + s, y + gap); c.stroke();
