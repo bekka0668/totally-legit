@@ -96,6 +96,11 @@ function drawCrosshair(c, x, y, xh, k) {
         for (let i = 0; i <= 8; i++) { const a = Math.PI / 8 + i * TAU / 8; i ? c.lineTo(x + Math.cos(a) * r, y + Math.sin(a) * r) : c.moveTo(x + Math.cos(a) * r, y + Math.sin(a) * r); }
         c.stroke(); return;
       }
+      case 'y_long': {
+        const s = size * 2;
+        c.moveTo(x - gap - s, y); c.lineTo(x - gap, y); c.moveTo(x + gap, y); c.lineTo(x + gap + s, y);
+        c.moveTo(x, y - gap - s); c.lineTo(x, y - gap); c.moveTo(x, y + gap); c.lineTo(x, y + gap + s); c.stroke(); return;
+      }
       case 'arrow': {
         const s = size * 0.8;
         c.moveTo(x - s, y + gap); c.lineTo(x, y + gap + s); c.lineTo(x + s, y + gap); c.stroke();
