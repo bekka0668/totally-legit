@@ -907,6 +907,7 @@ const BOT_NAMES = [
   'Daily_Grinder', 'Nade_Spammer', 'Camper_Van', 'Rage_Bait', 'Gg_Ez_Greg', 'Report_Bot', 'Uninstall_Ursula', 'Hotkey_Hal',
   'Spawn_Peeker', 'Ctrl_Alt_Deb', 'Keyboard_Kate', 'Lag_Lord_Lenny', 'Mouse_Acceleration', 'Afk_Albert', 'Respawn_Rosa', 'Bunny_Hopper',
   'Quick_Scope_Quinn', 'Noob_Tube', 'Ping_999', 'Couch_Potato', 'Tilted_Tom', 'Patch_Day_Pat',
+  'Calm_Carl', 'Rage_Ron', 'Happy_Hal', 'Salty_Sue',
   'Mute_Mike', 'Loud_Lola', 'Quiet_Quin', 'Tilt_Tess',
   'Delta_Dee', 'Omega_Oz', 'Zeta_Zoe', 'Sigma_Sid',
   'Bot_Bert', 'Alpha_Al', 'Beta_Bea', 'Gamma_Gil',
