@@ -1423,6 +1423,7 @@ const XHAIRS = [
   { id: 'triangle', name: 'Triforce-ish', cost: 120 },
   { id: 'plus', name: 'Thicc Plus', cost: 50 },
   { id: 'arrow', name: 'Down Arrow', cost: 70 },
+  { id: 'y_ddot', name: 'Diamond Dot', cost: 60 },
   { id: 'y_xdot', name: 'X Dot', cost: 65 },
   { id: 'y_tiny', name: 'Tiny Cross', cost: 35 },
   { id: 'y_long', name: 'Long Cross', cost: 45 },
@@ -6796,6 +6797,11 @@ function drawCrosshair(c, x, y, xh, k) {
         const g = gap * 0.7, s = size * 0.7;
         c.moveTo(x - g, y - g); c.lineTo(x - g - s, y - g - s); c.moveTo(x + g, y + g); c.lineTo(x + g + s, y + g + s);
         c.moveTo(x + g, y - g); c.lineTo(x + g + s, y - g - s); c.moveTo(x - g, y + g); c.lineTo(x - g - s, y + g + s); c.stroke();
+        c.beginPath(); c.arc(x, y, th, 0, TAU); c.fill(); return;
+      }
+      case 'y_ddot': {
+        const r = gap + size * 0.5;
+        c.moveTo(x, y - r); c.lineTo(x + r, y); c.lineTo(x, y + r); c.lineTo(x - r, y); c.closePath(); c.stroke();
         c.beginPath(); c.arc(x, y, th, 0, TAU); c.fill(); return;
       }
       case 'arrow': {
