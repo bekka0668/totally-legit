@@ -1162,6 +1162,7 @@ const GUNGAME_ORDER = ['launcher', 'minigun', 'rail', 'lmg', 'rifle', 'burst', '
 /* ---------------- contracts: Bandit's odd jobs ---------------- */
 // stat: which tracked event counts. max: track the best single-match value instead of a running total.
 const CONTRACTS = [
+  { id: 'y_streak2', text: 'Reach a {n}-kill streak in one match', stat: 'streak', base: 20, pay: 2.2, max: true },
   { id: 'multi2', text: 'Get {n} multi-kills', stat: 'multi', base: 20, pay: 1.6 },
   { id: 'hs2', text: 'Get {n} headshot kills', stat: 'hs', base: 60, pay: 1.3 },
   { id: 'salt2', text: 'Earn {n} salt', stat: 'salt', base: 150, pay: 1.3 },
