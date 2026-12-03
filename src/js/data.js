@@ -1199,6 +1199,7 @@ const RANK_XP = RANKS.map((_, i) => i === 0 ? 0 : Math.round(60 * Math.pow(1.62,
 /* ---------------- achievements ---------------- */
 const ACH = (id, name, desc, salt, test) => ({ id, name, desc, salt, test });
 const ACHIEVEMENTS = [
+  ACH('y_chat5k', 'Chatterbox Lobby', 'See 5,000 chat messages.', 30, s => s.chatMsgs >= 5000),
   ACH('y_rep100k', 'Report Magnet', 'Collect 100,000 reports.', 70, s => s.reports >= 1e5),
   ACH('y_time10', 'Ten Hours In', 'Play for 10 hours.', 50, s => s.playTime >= 36000),
   ACH('y_hits500k', 'On Target', 'Land 500,000 hits.', 60, s => s.hits >= 5e5),
