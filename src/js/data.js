@@ -469,6 +469,7 @@ const KILLFX = [
   { id: 'y_ash', name: 'Ashes', cost: 90, desc: 'Grey ash that floats down slowly.' },
   { id: 'y_cherryb', name: 'Cherry Blossom', cost: 210, desc: 'Soft pink petals scatter on the wind.' },
   { id: 'y_ice', name: 'Shatter', cost: 230, desc: 'Bots shatter like ice.' },
+  { id: 'y_toxic', name: 'Toxic Spill', cost: 170, desc: 'A splash of glowing green goo.' },
   { id: 'glitchfx', name: 'Desync', cost: 0, pass: true, desc: 'Bots smear sideways into cyan and magenta cubes. Bandit Pass only.' },
   { id: 'smoke', name: 'Logged Off', cost: 0, pass: true, desc: 'Bots puff into a slow grey cloud. Bandit Pass only.' },
 ];
