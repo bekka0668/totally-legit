@@ -1423,6 +1423,7 @@ const XHAIRS = [
   { id: 'triangle', name: 'Triforce-ish', cost: 120 },
   { id: 'plus', name: 'Thicc Plus', cost: 50 },
   { id: 'arrow', name: 'Down Arrow', cost: 70 },
+  { id: 'y_tiny', name: 'Tiny Cross', cost: 35 },
   { id: 'y_long', name: 'Long Cross', cost: 45 },
   { id: 'y_oct', name: 'Octagon', cost: 70 },
   { id: 'y_pent', name: 'Pentagon', cost: 70 },
@@ -6785,6 +6786,10 @@ function drawCrosshair(c, x, y, xh, k) {
         const s = size * 2;
         c.moveTo(x - gap - s, y); c.lineTo(x - gap, y); c.moveTo(x + gap, y); c.lineTo(x + gap + s, y);
         c.moveTo(x, y - gap - s); c.lineTo(x, y - gap); c.moveTo(x, y + gap); c.lineTo(x, y + gap + s); c.stroke(); return;
+      }
+      case 'y_tiny': {
+        const s = Math.max(2, size * 0.4);
+        c.moveTo(x - s, y); c.lineTo(x + s, y); c.moveTo(x, y - s); c.lineTo(x, y + s); c.stroke(); return;
       }
       case 'arrow': {
         const s = size * 0.8;
