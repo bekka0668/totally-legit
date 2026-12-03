@@ -1041,6 +1041,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'Some call it cheating. I call it a subscription.',
     'My return policy is a door. It only opens inward.',
     'I only accept credits, salt and compliments.',
     'Buy two cheats, get a third at full price.',
