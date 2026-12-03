@@ -1041,6 +1041,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'Ask about our loyalty discount. There is none, but ask.',
     'I tried playing legit once. Terrible experience.',
     'You look like someone who needs a bigger head. On the bots.',
     'Aim is temporary. Hitboxes are forever.',
