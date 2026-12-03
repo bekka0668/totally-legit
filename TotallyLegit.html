@@ -2221,6 +2221,7 @@ const RANK_XP = RANKS.map((_, i) => i === 0 ? 0 : Math.round(60 * Math.pow(1.62,
 /* ---------------- achievements ---------------- */
 const ACH = (id, name, desc, salt, test) => ({ id, name, desc, salt, test });
 const ACHIEVEMENTS = [
+  ACH('y_shots1m', 'Trigger Finger', 'Fire 1,000,000 shots.', 60, s => s.shots >= 1e6),
   ACH('y_d1k', 'Respawn Regular', 'Die 1,000 times.', 20, s => s.deaths >= 1000),
   ACH('y_k250k', 'Quarter Million', 'Get 250,000 kills.', 250, s => s.kills >= 250000),
   ACH('xpass2', 'Season Veteran', 'Reach Bandit Pass tier 40.', 40, s => Math.floor((s.passXp || 0) / PASS_XP) >= 40),
