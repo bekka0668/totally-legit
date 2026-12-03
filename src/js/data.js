@@ -1004,6 +1004,7 @@ CHAT.revenged = ['ok we are even', 'revenge? really?', 'fine, one each', 'you he
 CHAT.panic = ['wait he stopped hitting everything', 'oh now he misses?', 'he turned it off when the admin came lol', 'suddenly legit'];
 
 const SERVER_LINES = [
+  "Free respawns for everyone. Admin's treat.",
   'Server status: on fire. Literally, check the Volcano Lab.',
   'Patch notes: fixed nothing. Broke two things. Added a hat.',
   'Tip: cheaters hate this one simple trick (an admin who logs in).',
