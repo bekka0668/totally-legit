@@ -105,6 +105,12 @@ function drawCrosshair(c, x, y, xh, k) {
         const s = Math.max(2, size * 0.4);
         c.moveTo(x - s, y); c.lineTo(x + s, y); c.moveTo(x, y - s); c.lineTo(x, y + s); c.stroke(); return;
       }
+      case 'y_xdot': {
+        const g = gap * 0.7, s = size * 0.7;
+        c.moveTo(x - g, y - g); c.lineTo(x - g - s, y - g - s); c.moveTo(x + g, y + g); c.lineTo(x + g + s, y + g + s);
+        c.moveTo(x + g, y - g); c.lineTo(x + g + s, y - g - s); c.moveTo(x - g, y + g); c.lineTo(x - g - s, y + g + s); c.stroke();
+        c.beginPath(); c.arc(x, y, th, 0, TAU); c.fill(); return;
+      }
       case 'arrow': {
         const s = size * 0.8;
         c.moveTo(x - s, y + gap); c.lineTo(x, y + gap + s); c.lineTo(x + s, y + gap); c.stroke();
