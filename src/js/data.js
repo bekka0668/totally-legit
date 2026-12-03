@@ -1041,6 +1041,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'I only accept credits, salt and compliments.',
     'Buy two cheats, get a third at full price.',
     'Five cheats a day keeps the aim coach away.',
     'Every cheat is limited edition until I make more.',
