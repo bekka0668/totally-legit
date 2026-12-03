@@ -1255,6 +1255,8 @@ const Match = {
       for (let i = 0; i < 30; i++) this.addPart(x + U.rand(-0.3, 0.3), y + U.rand(0.4, 1.8), z + U.rand(-0.3, 0.3), U.rand(-2.5, 2.5), U.rand(0.5, 4), U.rand(-2.5, 2.5), U.rand(0.05, 0.1), [0.4, 1, 0.75], U.rand(1, 2.2), 6, 0.6, 0.2);
     } else if (kind === 'y_gold') {
       for (let i = 0; i < 50; i++) this.addPart(x + U.rand(-0.3, 0.3), y + U.rand(0.4, 1.8), z + U.rand(-0.3, 0.3), U.rand(-2.5, 2.5), U.rand(0.5, 4), U.rand(-2.5, 2.5), U.rand(0.05, 0.1), [1, 0.82, 0.25], U.rand(1, 2.2), 8, 1, 0.2);
+    } else if (kind === 'y_void') {
+      for (let i = 0; i < 40; i++) this.addPart(x + U.rand(-0.3, 0.3), y + U.rand(0.4, 1.8), z + U.rand(-0.3, 0.3), U.rand(-2.5, 2.5), U.rand(0.5, 4), U.rand(-2.5, 2.5), U.rand(0.05, 0.1), [0.4, 0.15, 0.7], U.rand(1, 2.2), -1.2, 0.9, 0.2);
     } else if (kind === 'smoke') {
       for (let i = 0; i < 26; i++) this.addPart(x + U.rand(-0.4, 0.4), y + U.rand(0.3, 1.8), z + U.rand(-0.4, 0.4), U.rand(-0.5, 0.5), U.rand(0.3, 1.2), U.rand(-0.5, 0.5), U.rand(0.25, 0.45), [0.55, 0.57, 0.6], U.rand(1.4, 2.4), -0.6, 0, 0);
     } else if (kind === 'fireworks') {
