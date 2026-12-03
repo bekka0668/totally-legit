@@ -1251,6 +1251,8 @@ const Match = {
       for (let i = 0; i < 18; i++) this.addPart(x, y + 1.1, z, U.rand(-3, 3), U.rand(2, 5), U.rand(-3, 3), 0.14, [[1, 0.2, 0.2], [0.2, 0.5, 1], [1, 0.85, 0.2], [0.2, 0.8, 0.3]][i % 4], U.rand(2, 3), 14, 0.1, 0.4, 0.08, 0.2);
     } else if (kind === 'lightning') {
       this.addTracer([x, y + 30, z], [x, y, z], [0.8, 0.9, 1], 0.12, 0.25); for (let i = 0; i < 20; i++) this.addPart(x, y + 0.2, z, U.rand(-4, 4), U.rand(1, 4), U.rand(-4, 4), 0.05, [0.8, 0.9, 1], 0.5, 6, 1, 0);
+    } else if (kind === 'y_mint') {
+      for (let i = 0; i < 30; i++) this.addPart(x + U.rand(-0.3, 0.3), y + U.rand(0.4, 1.8), z + U.rand(-0.3, 0.3), U.rand(-2.5, 2.5), U.rand(0.5, 4), U.rand(-2.5, 2.5), U.rand(0.05, 0.1), [0.4, 1, 0.75], U.rand(1, 2.2), 6, 0.6, 0.2);
     } else if (kind === 'smoke') {
       for (let i = 0; i < 26; i++) this.addPart(x + U.rand(-0.4, 0.4), y + U.rand(0.3, 1.8), z + U.rand(-0.4, 0.4), U.rand(-0.5, 0.5), U.rand(0.3, 1.2), U.rand(-0.5, 0.5), U.rand(0.25, 0.45), [0.55, 0.57, 0.6], U.rand(1.4, 2.4), -0.6, 0, 0);
     } else if (kind === 'fireworks') {

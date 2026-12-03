@@ -696,3 +696,5 @@ input[type="range"] { width: 100%; accent-color: var(--signal); }
 .fx-bricks { background: linear-gradient(90deg, #ff3a3a 0 25%, #3a7aff 25% 50%, #ffd23a 50% 75%, #3acc5a 75%); }
 
 .fx-lightning { background: linear-gradient(160deg, transparent 45%, #e6f0ff 45% 52%, transparent 52%), #141a2e; }
+
+.fx-y_mint { background: radial-gradient(circle at 40% 45%, #5fe3a1 0 14%, transparent 15%), radial-gradient(circle at 62% 60%, #5fe3a1 0 10%, transparent 11%), #161c2e; }
