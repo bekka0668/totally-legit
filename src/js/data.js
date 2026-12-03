@@ -985,7 +985,7 @@ const ADMIN_NAMES = ['mod_Greg', 'admin_Linda', 'SysOp_Dave', 'mod_Priya', 'xX_A
 const ADMIN_LINES = {
   join: ['ok what is going on in here', 'got 40 reports, spectating', 'who is the problem', 'reports came in. watching.', 'admin here. play normal.', 'i was eating dinner. this better be good'],
   watching: ['zooming in on your crosshair', 'interesting angle', 'mhm', 'i see you', 'hold on, rewinding the demo', 'hmm', 'still watching', 'interesting', 'keep playing', 'taking notes', 'recording'],
-  clean: ['he is clean, you are all just bad', 'ticket closed: skill issue', 'looks legit to me', 'nothing here, back to dinner', 'he is just good. stop reporting', 'false alarm. closing the ticket', 'cant find anything. gg'],
+  clean: ['all good here, carry on', 'no evidence, reports dismissed', 'he is clean, you are all just bad', 'ticket closed: skill issue', 'looks legit to me', 'nothing here, back to dinner', 'he is just good. stop reporting', 'false alarm. closing the ticket', 'cant find anything. gg'],
   kick: ['yeah no. kicked.', 'that was not legit. bye', 'kicking for "suspicious gameplay"', 'enough of that. kicked'],
   bribe: ['...ok i saw nothing', 'transfer received. going afk', 'i am suddenly very busy', 'nice doing business'],
 };
