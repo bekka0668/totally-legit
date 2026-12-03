@@ -1199,6 +1199,7 @@ const RANK_XP = RANKS.map((_, i) => i === 0 ? 0 : Math.round(60 * Math.pow(1.62,
 /* ---------------- achievements ---------------- */
 const ACH = (id, name, desc, salt, test) => ({ id, name, desc, salt, test });
 const ACHIEVEMENTS = [
+  ACH('y_salt50k', 'Salt Baron', 'Collect 50,000 salt.', 100, s => s.saltEarned >= 50000),
   ACH('y_best1m', 'Payday', 'Earn 1,000,000 credits in one match.', 60, s => s.bestMatch >= 1e6),
   ACH('y_ally1k', 'Carry Duty', 'Have teammates get 1,000 kills for you.', 30, s => (s.allyKills || 0) >= 1000),
   ACH('y_rounds100', 'Round Collector', 'Win 100 clutch rounds.', 40, s => (s.roundsWon || 0) >= 100),
