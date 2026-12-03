@@ -417,6 +417,7 @@ const XHAIRS = [
   { id: 'triangle', name: 'Triforce-ish', cost: 120 },
   { id: 'plus', name: 'Thicc Plus', cost: 50 },
   { id: 'arrow', name: 'Down Arrow', cost: 70 },
+  { id: 'y_pent', name: 'Pentagon', cost: 70 },
   { id: 'tribar', name: 'Tri-Bar', cost: 85 },
   { id: 'pip', name: 'Single Pip', cost: 30 },
   { id: 'wings', name: 'Wings', cost: 95 },
