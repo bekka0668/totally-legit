@@ -1041,6 +1041,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'Aim is temporary. Hitboxes are forever.',
     'The black market restocks at midnight. I do not sleep.',
     'BotGuard sends me a holiday card every year.',
     'Some call it cheating. I call it a subscription.',
