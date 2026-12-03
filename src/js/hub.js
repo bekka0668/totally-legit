@@ -453,6 +453,7 @@ const Hub = {
       ['Total XP', U.fmt(s.xp || 0)],
       ['Headshot kills', U.fmt(s.hs)],
       ['Shots fired', U.fmt(s.shots)],
+      ['Hits landed', U.fmt(s.hits)],
       ['Best multi-kill', U.fmt(s.bestMulti || 0)],
       ['Kills per match', s.matches ? (s.kills / s.matches).toFixed(1) : '0'],
       ['Win rate', s.matches ? Math.round(s.wins / s.matches * 100) + '%' : '0%'],
