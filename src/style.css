@@ -718,3 +718,5 @@ input[type="range"] { width: 100%; accent-color: var(--signal); }
 .fx-g_sun { background: radial-gradient(circle at 40% 45%, #fff2a0 0 14%, transparent 15%), radial-gradient(circle at 62% 60%, #fff2a0 0 10%, transparent 11%), #161c2e; }
 
 .fx-g_blood { background: radial-gradient(circle at 40% 45%, #2a201a 0 14%, transparent 15%), radial-gradient(circle at 62% 60%, #2a201a 0 10%, transparent 11%), #161c2e; }
+
+.fx-g_candy { background: radial-gradient(circle at 40% 45%, #ff6ac0 0 14%, transparent 15%), radial-gradient(circle at 62% 60%, #ff6ac0 0 10%, transparent 11%), #161c2e; }
