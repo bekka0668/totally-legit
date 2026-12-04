@@ -156,6 +156,9 @@ function drawCrosshair(c, x, y, xh, k) {
         const r = gap + size * 0.7;
         c.arc(x, y, r, 0, TAU); c.moveTo(x - r, y); c.lineTo(x + r, y); c.moveTo(x, y - r); c.lineTo(x, y + r); c.stroke(); return;
       }
+      case 'g_bigdot': {
+        c.arc(x, y, th * 2.2, 0, TAU); c.fill(); return;
+      }
       case 'arrow': {
         const s = size * 0.8;
         c.moveTo(x - s, y + gap); c.lineTo(x, y + gap + s); c.lineTo(x + s, y + gap); c.stroke();

@@ -1479,6 +1479,7 @@ const XHAIRS = [
   { id: 'triangle', name: 'Triforce-ish', cost: 120 },
   { id: 'plus', name: 'Thicc Plus', cost: 50 },
   { id: 'arrow', name: 'Down Arrow', cost: 70 },
+  { id: 'g_bigdot', name: 'Big Dot', cost: 35 },
   { id: 'g_ringcross', name: 'Ring Cross', cost: 95 },
   { id: 'g_vline', name: 'Vertical', cost: 40 },
   { id: 'g_tridot', name: 'Triangle Dot', cost: 70 },
@@ -6983,6 +6984,9 @@ function drawCrosshair(c, x, y, xh, k) {
       case 'g_ringcross': {
         const r = gap + size * 0.7;
         c.arc(x, y, r, 0, TAU); c.moveTo(x - r, y); c.lineTo(x + r, y); c.moveTo(x, y - r); c.lineTo(x, y + r); c.stroke(); return;
+      }
+      case 'g_bigdot': {
+        c.arc(x, y, th * 2.2, 0, TAU); c.fill(); return;
       }
       case 'arrow': {
         const s = size * 0.8;
