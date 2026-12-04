@@ -1089,6 +1089,7 @@ CHAT.revenged = ['ok we are even', 'revenge? really?', 'fine, one each', 'you he
 CHAT.panic = ['wait he stopped hitting everything', 'oh now he misses?', 'he turned it off when the admin came lol', 'suddenly legit'];
 
 const SERVER_LINES = [
+  'Thank you for choosing BOTCAMP. You had no other choice.',
   'Free hugs at spawn. Bring armor.',
   'The scoreboard is accurate. Unfortunately.',
   'Tip: crouching does nothing. Do it anyway.',
