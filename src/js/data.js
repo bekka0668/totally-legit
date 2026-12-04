@@ -1141,6 +1141,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'Your secret is safe with me. For a fee.',
     'Credits in, power out. Simple economics.',
     'I have a cheat for that. I have a cheat for everything.',
     'Bans are just vacations from the game.',
