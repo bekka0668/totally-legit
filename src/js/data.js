@@ -532,6 +532,7 @@ const KILLFX = [
   { id: 'g_royal', name: 'Royal Decree', cost: 220, desc: 'Purple and gold flakes.' },
   { id: 'g_sakura', name: 'Petal Storm', cost: 235, desc: 'A storm of pink petals.' },
   { id: 'g_ember2', name: 'Wildfire', cost: 250, desc: 'Hot orange-red sparks that rise.' },
+  { id: 'g_frost', name: 'Frost Bite', cost: 265, desc: 'Icy blue shards that fall fast.' },
   { id: 'glitchfx', name: 'Desync', cost: 0, pass: true, desc: 'Bots smear sideways into cyan and magenta cubes. Bandit Pass only.' },
   { id: 'smoke', name: 'Logged Off', cost: 0, pass: true, desc: 'Bots puff into a slow grey cloud. Bandit Pass only.' },
 ];
