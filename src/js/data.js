@@ -1089,6 +1089,7 @@ CHAT.revenged = ['ok we are even', 'revenge? really?', 'fine, one each', 'you he
 CHAT.panic = ['wait he stopped hitting everything', 'oh now he misses?', 'he turned it off when the admin came lol', 'suddenly legit'];
 
 const SERVER_LINES = [
+  'Bots online: plenty. Humans online: one, and he is cheating.',
   'Daily reminder: the admin is still AFK.',
   'Ban appeals are reviewed by a magic 8-ball.',
   'Your feedback is important to us. It is in a drawer.',
