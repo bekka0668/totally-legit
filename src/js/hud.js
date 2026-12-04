@@ -134,6 +134,11 @@ function drawCrosshair(c, x, y, xh, k) {
         for (let i = 0; i <= 6; i++) { const a = 0 + i * TAU / 6; i ? c.lineTo(x + Math.cos(a) * r, y + Math.sin(a) * r) : c.moveTo(x + Math.cos(a) * r, y + Math.sin(a) * r); }
         c.stroke(); c.beginPath(); c.arc(x, y, th, 0, TAU); c.fill(); return;
       }
+      case 'g_pentdot': {
+        const r = gap + size * 0.6;
+        for (let i = 0; i <= 5; i++) { const a = -Math.PI / 2 + i * TAU / 5; i ? c.lineTo(x + Math.cos(a) * r, y + Math.sin(a) * r) : c.moveTo(x + Math.cos(a) * r, y + Math.sin(a) * r); }
+        c.stroke(); c.beginPath(); c.arc(x, y, th, 0, TAU); c.fill(); return;
+      }
       case 'arrow': {
         const s = size * 0.8;
         c.moveTo(x - s, y + gap); c.lineTo(x, y + gap + s); c.lineTo(x + s, y + gap); c.stroke();
