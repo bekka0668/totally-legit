@@ -159,6 +159,10 @@ function drawCrosshair(c, x, y, xh, k) {
       case 'g_bigdot': {
         c.arc(x, y, th * 2.2, 0, TAU); c.fill(); return;
       }
+      case 'g_threedot': {
+        for (const dx of [-1, 0, 1]) { c.beginPath(); c.arc(x + dx * (gap + size * 0.4), y, th, 0, TAU); c.fill(); }
+        return;
+      }
       case 'arrow': {
         const s = size * 0.8;
         c.moveTo(x - s, y + gap); c.lineTo(x, y + gap + s); c.lineTo(x + s, y + gap); c.stroke();
