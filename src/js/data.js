@@ -534,6 +534,7 @@ const KILLFX = [
   { id: 'g_ember2', name: 'Wildfire', cost: 250, desc: 'Hot orange-red sparks that rise.' },
   { id: 'g_frost', name: 'Frost Bite', cost: 265, desc: 'Icy blue shards that fall fast.' },
   { id: 'g_shadow', name: 'Shadow Step', cost: 280, desc: 'Black smoke that lingers.' },
+  { id: 'g_citrus', name: 'Citrus Squeeze', cost: 295, desc: 'Orange and yellow juice bits.' },
   { id: 'glitchfx', name: 'Desync', cost: 0, pass: true, desc: 'Bots smear sideways into cyan and magenta cubes. Bandit Pass only.' },
   { id: 'smoke', name: 'Logged Off', cost: 0, pass: true, desc: 'Bots puff into a slow grey cloud. Bandit Pass only.' },
 ];
