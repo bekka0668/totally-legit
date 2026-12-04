@@ -1141,6 +1141,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'Back so soon? I knew you would be.',
     'Cheats are like snacks. One is never enough.',
     'The raccoon always gets paid.',
     'If you can read this, buy something.',
