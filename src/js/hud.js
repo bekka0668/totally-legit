@@ -152,6 +152,10 @@ function drawCrosshair(c, x, y, xh, k) {
       case 'g_vline': {
         c.moveTo(x, y - gap - size * 1.4); c.lineTo(x, y - gap); c.moveTo(x, y + gap); c.lineTo(x, y + gap + size * 1.4); c.stroke(); return;
       }
+      case 'g_ringcross': {
+        const r = gap + size * 0.7;
+        c.arc(x, y, r, 0, TAU); c.moveTo(x - r, y); c.lineTo(x + r, y); c.moveTo(x, y - r); c.lineTo(x, y + r); c.stroke(); return;
+      }
       case 'arrow': {
         const s = size * 0.8;
         c.moveTo(x - s, y + gap); c.lineTo(x, y + gap + s); c.lineTo(x + s, y + gap); c.stroke();
