@@ -403,6 +403,7 @@ const SKINS = [
   { id: 'g_lavender', name: 'Lavender', cost: 146, c0: '#b08aff', c1: '#3d3059', pat: 0, spec: 0.6 },
   { id: 'g_lavender_camo', name: 'Lavender Camo', cost: 153, c0: '#b08aff', c1: '#4f3e72', pat: 4, spec: 0.25 },
   { id: 'g_charcoal', name: 'Charcoal', cost: 160, c0: '#2a2a30', c1: '#0e0e10', pat: 0, spec: 0.6 },
+  { id: 'g_charcoal_camo', name: 'Charcoal Camo', cost: 167, c0: '#2a2a30', c1: '#121215', pat: 4, spec: 0.25 },
   // Bandit Pass exclusives
   { id: 'p_static', name: 'Static Noise', cost: 0, pass: true, c0: '#d9dde4', c1: '#2a2d33', pat: 6, spec: 0.4 },
   { id: 'p_sunset', name: 'Rooftop Sunset', cost: 0, pass: true, c0: '#ff9b6a', c1: '#5b2a6e', pat: 0, spec: 0.8 },
