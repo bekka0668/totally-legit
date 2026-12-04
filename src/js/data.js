@@ -1141,6 +1141,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'I once sold a wallhack to a wall.',
     'Fresh cheats, still warm from the compiler.',
     'Please keep your hands inside the cheat loader.',
     'Back so soon? I knew you would be.',
