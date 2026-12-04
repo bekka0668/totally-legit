@@ -950,7 +950,7 @@ const CHAT = {
   reflect: ['i shot myself apparently', 'uno reverse card', 'my bullets hit me??', 'the damage came back', 'i died shooting HIM', 'how did i die', 'my bullets came back', 'reflect hack??'],
   multi: ['that was a five piece', 'he deleted the whole squad', 'that was a highlight reel', 'four at once??', 'three in one second??', 'he cleared the whole room', 'that was a montage clip', 'bro got 3 in a second', 'how', 'multikill with that?', 'ok that is not normal'],
   deathCheat: ['THE CHEATER IS MORTAL', 'he can die!!', 'screenshot this', 'finally a clean shot', 'finally', 'GOT HIM', 'cheats cant save you', 'who is the bot now', 'killed the cheater', 'first death all game lol'],
-  respAdmit: ['he really just said it', 'confession accepted', 'admins read that', 'HE ADMITTED IT', 'screenshotted', 'lmao he said it', 'admitted it', 'thanks for confirming'],
+  respAdmit: ['the honesty is refreshing', 'at least he admits it', 'he really just said it', 'confession accepted', 'admins read that', 'HE ADMITTED IT', 'screenshotted', 'lmao he said it', 'admitted it', 'thanks for confirming'],
   respLegit: ['legit like a three dollar bill', 'legit, sure, ok', 'legit my foot', 'your aim says otherwise', 'ok mr legit', 'sure buddy', 'yeah right', 'and i am the pope', 'totally legit huh', 'sure you are', 'lol ok'],
   respGG: ['gg, see you next lobby', 'gg i guess', 'gg wp everyone', 'gg, now uninstall the cheats', 'gg go next', 'gg but you know what you did', 'ggs', 'gg', 'gg wp', 'gg i guess', 'no gg from me', 'gg cheater'],
   respEZ: ['ez for you because of cheats', 'typing ez with walls on lol', 'bro typed ez', 'ez with cheats', 'REPORTED AGAIN', 'you need help', 'not ez when you pay for it'],
