@@ -1089,6 +1089,7 @@ CHAT.revenged = ['ok we are even', 'revenge? really?', 'fine, one each', 'you he
 CHAT.panic = ['wait he stopped hitting everything', 'oh now he misses?', 'he turned it off when the admin came lol', 'suddenly legit'];
 
 const SERVER_LINES = [
+  'Tip: crouching does nothing. Do it anyway.',
   'Lobby rules updated. Nobody read them.',
   'Anti-cheat status: thinking about it.',
   'Respawn timers are calculated by vibes.',
