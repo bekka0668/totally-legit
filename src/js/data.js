@@ -530,6 +530,7 @@ const KILLFX = [
   { id: 'g_rust', name: 'Rust Bucket', cost: 190, desc: 'Bots crumble into rusty flakes.' },
   { id: 'g_aqua', name: 'Aqua Pop', cost: 205, desc: 'Bright cyan droplets.' },
   { id: 'g_royal', name: 'Royal Decree', cost: 220, desc: 'Purple and gold flakes.' },
+  { id: 'g_sakura', name: 'Petal Storm', cost: 235, desc: 'A storm of pink petals.' },
   { id: 'glitchfx', name: 'Desync', cost: 0, pass: true, desc: 'Bots smear sideways into cyan and magenta cubes. Bandit Pass only.' },
   { id: 'smoke', name: 'Logged Off', cost: 0, pass: true, desc: 'Bots puff into a slow grey cloud. Bandit Pass only.' },
 ];
