@@ -523,6 +523,7 @@ const KILLFX = [
   { id: 'y_ember', name: 'Embers', cost: 190, desc: 'Orange embers rise and fade.' },
   { id: 'g_ocean', name: 'Sea Spray', cost: 100, desc: 'Bots splash apart like a wave.' },
   { id: 'g_sun', name: 'Sunburst', cost: 115, desc: 'A bright yellow-white flash of sparks.' },
+  { id: 'g_blood', name: 'Oil Leak', cost: 130, desc: 'Bots leak dark oil everywhere. They are robots.' },
   { id: 'glitchfx', name: 'Desync', cost: 0, pass: true, desc: 'Bots smear sideways into cyan and magenta cubes. Bandit Pass only.' },
   { id: 'smoke', name: 'Logged Off', cost: 0, pass: true, desc: 'Bots puff into a slow grey cloud. Bandit Pass only.' },
 ];
