@@ -1318,6 +1318,7 @@ const RANK_XP = RANKS.map((_, i) => i === 0 ? 0 : Math.round(60 * Math.pow(1.62,
 /* ---------------- achievements ---------------- */
 const ACH = (id, name, desc, salt, test) => ({ id, name, desc, salt, test });
 const ACHIEVEMENTS = [
+  ACH('g_m1000', 'Thousand Lobbies', 'Play 1,000 matches.', 100, s => s.matches >= 1000),
   ACH('g_m250', 'Dedicated', 'Play 250 matches.', 40, s => s.matches >= 250),
   ACH('g_m50', 'Weekly Player', 'Play 50 matches.', 15, s => s.matches >= 50),
   ACH('g_m25', 'Getting Comfortable', 'Play 25 matches.', 10, s => s.matches >= 25),
