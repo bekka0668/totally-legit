@@ -1141,6 +1141,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'Credits in, power out. Simple economics.',
     'I have a cheat for that. I have a cheat for everything.',
     'Bans are just vacations from the game.',
     'Think of me as your aim coach. With extra steps.',
