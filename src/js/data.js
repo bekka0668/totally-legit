@@ -1318,6 +1318,7 @@ const RANK_XP = RANKS.map((_, i) => i === 0 ? 0 : Math.round(60 * Math.pow(1.62,
 /* ---------------- achievements ---------------- */
 const ACH = (id, name, desc, salt, test) => ({ id, name, desc, salt, test });
 const ACHIEVEMENTS = [
+  ACH('g_cr100m', 'Nine Figures', 'Earn 100,000,000 credits in total.', 70, s => s.crEarned >= 1e8),
   ACH('g_cr100k', 'Six Figures', 'Earn 100,000 credits in total.', 15, s => s.crEarned >= 1e5),
   ACH('g_st75', 'Legendary Run', 'Reach a 75-kill streak.', 60, s => s.bestStreak >= 75),
   ACH('g_st25', 'Rampage', 'Reach a 25-kill streak.', 25, s => s.bestStreak >= 25),
