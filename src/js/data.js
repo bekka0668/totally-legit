@@ -1089,6 +1089,7 @@ CHAT.revenged = ['ok we are even', 'revenge? really?', 'fine, one each', 'you he
 CHAT.panic = ['wait he stopped hitting everything', 'oh now he misses?', 'he turned it off when the admin came lol', 'suddenly legit'];
 
 const SERVER_LINES = [
+  'Congrats to everyone who got killed today. Participation counts.',
   'Server temperature: spicy.',
   'The lag you feel is a feature.',
   'Bots online: plenty. Humans online: one, and he is cheating.',
