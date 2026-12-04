@@ -1089,6 +1089,7 @@ CHAT.revenged = ['ok we are even', 'revenge? really?', 'fine, one each', 'you he
 CHAT.panic = ['wait he stopped hitting everything', 'oh now he misses?', 'he turned it off when the admin came lol', 'suddenly legit'];
 
 const SERVER_LINES = [
+  'Server announcement: nothing to announce.',
   'Lobby mood forecast: salty with a chance of reports.',
   'Please do not feed the bots.',
   'Cheaters detected: yes. Action taken: no.',
