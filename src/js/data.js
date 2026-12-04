@@ -1141,6 +1141,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'If you can read this, buy something.',
     'I do not do refunds. I do re-buys.',
     "Today's special: everything, at full price.",
     'Ask about our loyalty discount. There is none, but ask.',
