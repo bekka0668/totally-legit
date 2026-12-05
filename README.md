@@ -4,7 +4,7 @@ An incremental first-person shooter about a player who can't aim. You win matche
 
 ## Play
 
-Double-click `TotallyLegit.html`. It runs offline in any current desktop browser with WebGL 2 (Chrome, Edge, Firefox, Safari). Progress saves in the browser automatically; the Stats tab has a save code you can copy to move it.
+Double-click `TotallyLegit.html`. It runs offline in any current desktop browser with WebGL 2 (Chrome, Edge, Firefox, Safari). Progress saves in the browser automatically; the Stats tab has a save code you can copy to move it. 
 
 | Key | Action |
 | --- | --- |
