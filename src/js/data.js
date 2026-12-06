@@ -1050,7 +1050,7 @@ const CHAT = {
   nuke: ['the lobby got rebooted', 'everyone left the chat at once', 'THE WHOLE SERVER DIED', 'did he just delete us', 'everyone died at once', 'what. just. happened.', 'i am calling the developers', 'ctrl alt delete??'],
   bounty: ['how much am i even worth', 'i did not sign up for this', 'why is there a price on my head', 'stop hunting me', 'i am not the bounty, he is', 'why does everyone want me dead'],
   bossGreet: ['your bullets are a rounding error', 'i have read your patch notes', 'i have three health bars', 'kneel', 'FEAR ME', 'i am the raid boss', 'bring it, tiny', 'i was trained on 10000 matches', 'you cannot aim. i can.'],
-  bossHurt: ['my armor!', 'you will regret that', 'that tickles', 'ow', 'stop that', 'my health bar!', 'you will pay for that', 'minions, help!'],
+  bossHurt: ['that was my good armor', 'my armor!', 'you will regret that', 'that tickles', 'ow', 'stop that', 'my health bar!', 'you will pay for that', 'minions, help!'],
   bossDown: ['the boss has fallen', 'i will respawn... stronger', 'i... have been... patched out', 'impossible', 'tell my creators... i tried', 'gg i guess'],
   gungame: ['why does he keep switching guns', 'he is speedrunning the arsenal', 'one more gun and he wins', 'STOP HIM BEFORE THE LAST GUN'],
   headsOnly: ['headshots only and he never misses', 'every bullet in the head', 'he is not even aiming at bodies'],
