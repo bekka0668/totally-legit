@@ -1086,7 +1086,7 @@ CHAT.nade = ['who keeps throwing these', 'that grenade had a gps', 'grenade out'
 CHAT.xbow = ['got bonked by an arrow', 'pew. i mean thwip', 'medieval aimbot', 'did he just shoot me with a stick', 'silent but deadly', 'i didnt even hear it', 'robin hood over here'];
 CHAT.minigun = ['the spinny gun is out again', 'brrrrrrt', 'the hair dryer is back', 'WHAT IS THAT NOISE', 'he brought a minigun', 'bro is blow drying the map', 'that thing never reloads'];
 CHAT.revenged = ['fair enough', 'ok we are even', 'revenge? really?', 'fine, one each', 'you held a grudge huh', 'i deserved that'];
-CHAT.panic = ['wait he stopped hitting everything', 'oh now he misses?', 'he turned it off when the admin came lol', 'suddenly legit'];
+CHAT.panic = ['his aim got worse the second the admin joined', 'wait he stopped hitting everything', 'oh now he misses?', 'he turned it off when the admin came lol', 'suddenly legit'];
 
 const SERVER_LINES = [
   'Thank you for choosing BOTCAMP. You had no other choice.',
