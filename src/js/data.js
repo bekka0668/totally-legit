@@ -1146,6 +1146,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'I accept credits, salt, and shiny objects.',
     'Aim is a skill. Buying aim is a smarter skill.',
     'Every great player started with a small loan from me.',
     'Refunds? Never heard of them.',
