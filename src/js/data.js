@@ -1044,7 +1044,7 @@ const CHAT = {
   respHiSus: ['nice try being nice', 'hi is not a defense', 'do not hi me', 'hi cheater, bye cheater', 'hello cheater', 'dont talk to me', 'no'],
   respOther: ['typing wont save you', 'ok cool, still reported', 'did anyone ask though', 'cool', 'and i care because?', 'ok and?', 'nobody is reading this', 'type less shoot more', 'what', 'nobody asked', 'ok', '?', 'lol', 'who asked', 'cool story'],
   join: ['brought snacks for the drama', 'is this the lobby from the clip', 'heard there was a cheater, came to watch', 'sup nerds', 'did i miss the cheater', 'here for the drama', 'hi', 'what did i miss', 'why is everyone mad', 'yo', 'who is the cheater', 'hello', 'oh no not this guy again', 'is it safe to join', 'why is the lobby on fire'],
-  kicked: ['that is not how admin works', 'WHO KICKED ME', 'since when is he admin', 'he kicked him??', 'abuse of power', 'the cheater is the ADMIN now?', 'this server is a dictatorship'],
+  kicked: ['bro is running the server too??', 'that is not how admin works', 'WHO KICKED ME', 'since when is he admin', 'he kicked him??', 'abuse of power', 'the cheater is the ADMIN now?', 'this server is a dictatorship'],
   strike: ['WHAT WAS THAT', 'did the sky just shoot me', 'AIRSTRIKE?? in this game?', 'there are no killstreaks in this mode', 'bro called in the air force'],
   laser: ['A LASER FROM SPACE', 'what is that beam', 'orbital??', 'he has a satellite', 'i just got deleted from orbit'],
   nuke: ['THE WHOLE SERVER DIED', 'did he just delete us', 'everyone died at once', 'what. just. happened.', 'i am calling the developers', 'ctrl alt delete??'],
