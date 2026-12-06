@@ -1040,7 +1040,7 @@ const CHAT = {
   respGG: ['gg wp, mostly the wp part', 'gg i am going outside', 'gg, enjoy the ban', 'gg, see you next lobby', 'gg i guess', 'gg wp everyone', 'gg, now uninstall the cheats', 'gg go next', 'gg but you know what you did', 'ggs', 'gg', 'gg wp', 'gg i guess', 'no gg from me', 'gg cheater'],
   respEZ: ['ez until the ban wave', 'bought ez, not earned', 'ez because you paid for it', 'easy mode enabled lol', 'ez when you have walls', 'ez for you because of cheats', 'typing ez with walls on lol', 'bro typed ez', 'ez with cheats', 'REPORTED AGAIN', 'you need help', 'not ez when you pay for it'],
   respSorry: ['cool, now uninstall', 'save the sorry for the admin', 'sorry is not a patch', 'too late for sorry', 'sorry does not refund my k/d', 'apology not accepted', 'then turn it off', 'sure you are', 'sorry wont fix it'],
-  respHi: ['oh hi', 'yo yo', 'hey there', 'welcome', 'hiya', 'hi', 'hey', 'hello', 'yo'],
+  respHi: ['heya', 'oh hi', 'yo yo', 'hey there', 'welcome', 'hiya', 'hi', 'hey', 'hello', 'yo'],
   respHiSus: ['do not hi me', 'hi cheater, bye cheater', 'hello cheater', 'dont talk to me', 'no'],
   respOther: ['cool', 'and i care because?', 'ok and?', 'nobody is reading this', 'type less shoot more', 'what', 'nobody asked', 'ok', '?', 'lol', 'who asked', 'cool story'],
   join: ['sup nerds', 'did i miss the cheater', 'here for the drama', 'hi', 'what did i miss', 'why is everyone mad', 'yo', 'who is the cheater', 'hello', 'oh no not this guy again', 'is it safe to join', 'why is the lobby on fire'],
