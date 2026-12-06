@@ -1042,7 +1042,7 @@ const CHAT = {
   respSorry: ['cool, now uninstall', 'save the sorry for the admin', 'sorry is not a patch', 'too late for sorry', 'sorry does not refund my k/d', 'apology not accepted', 'then turn it off', 'sure you are', 'sorry wont fix it'],
   respHi: ['o/ hi', 'heya', 'oh hi', 'yo yo', 'hey there', 'welcome', 'hiya', 'hi', 'hey', 'hello', 'yo'],
   respHiSus: ['nice try being nice', 'hi is not a defense', 'do not hi me', 'hi cheater, bye cheater', 'hello cheater', 'dont talk to me', 'no'],
-  respOther: ['did anyone ask though', 'cool', 'and i care because?', 'ok and?', 'nobody is reading this', 'type less shoot more', 'what', 'nobody asked', 'ok', '?', 'lol', 'who asked', 'cool story'],
+  respOther: ['ok cool, still reported', 'did anyone ask though', 'cool', 'and i care because?', 'ok and?', 'nobody is reading this', 'type less shoot more', 'what', 'nobody asked', 'ok', '?', 'lol', 'who asked', 'cool story'],
   join: ['sup nerds', 'did i miss the cheater', 'here for the drama', 'hi', 'what did i miss', 'why is everyone mad', 'yo', 'who is the cheater', 'hello', 'oh no not this guy again', 'is it safe to join', 'why is the lobby on fire'],
   kicked: ['WHO KICKED ME', 'since when is he admin', 'he kicked him??', 'abuse of power', 'the cheater is the ADMIN now?', 'this server is a dictatorship'],
   strike: ['WHAT WAS THAT', 'did the sky just shoot me', 'AIRSTRIKE?? in this game?', 'there are no killstreaks in this mode', 'bro called in the air force'],
