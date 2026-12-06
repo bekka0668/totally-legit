@@ -1146,6 +1146,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'Every great player started with a small loan from me.',
     'Refunds? Never heard of them.',
     'Nice wallet. Shame if something emptied it.',
     'Your secret is safe with me. For a fee.',
