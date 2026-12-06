@@ -1261,7 +1261,7 @@ function matchupLabel(map, modeId, extraBots) {
 Object.assign(CHAT, {
   squadGreet: ['all of us on one guy, this is fair', 'squad up boys', '{n} on 1 lol', 'lets get him', 'focus the solo guy', 'ez win boys', 'gl solo', 'stick together', 'we got this', 'he is alone lol'],
   squadSpot: ['he went quiet, careful', 'he is by the vents', 'he is in the corner', 'top of the stairs', 'he is on the left', 'behind the pillar', 'he went upstairs', 'he is here', 'spotted', 'on me', 'pushing him', 'found him', 'rotate to me', 'he is by the crates', 'follow me'],
-  squadLosing: ['we need a new plan', 'this is embarrassing for us', 'regroup regroup', 'he is farming us', 'someone flank him please', 'HOW IS HE WINNING 1V{n}', 'we have more people', 'he is the final boss', 'bro is solo and winning', 'we need backup', 'all of us vs him and we are losing'],
+  squadLosing: ['this was supposed to be easy', 'we need a new plan', 'this is embarrassing for us', 'regroup regroup', 'he is farming us', 'someone flank him please', 'HOW IS HE WINNING 1V{n}', 'we have more people', 'he is the final boss', 'bro is solo and winning', 'we need backup', 'all of us vs him and we are losing'],
   lastBot: ['last one standing, wish me luck', 'it is all on me now', 'just me left', 'ok 1v1 me', 'i got this', 'where did everyone go', 'help', 'great, its on me again'],
   clutchLost: ['how did he clutch that', 'ACE??', 'he killed all of us', 'that round was not legit', 'we lost to ONE guy'],
   clutchWon: ['ez round', 'got him', 'round is ours', 'nice try solo', 'too easy'],
