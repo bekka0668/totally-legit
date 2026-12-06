@@ -1076,7 +1076,7 @@ const ADMIN_LINES = {
 };
 CHAT.adminCheer = ['admin look at the killfeed', 'an actual admin!!', 'look at him admin, LOOK', 'FINALLY AN ADMIN', 'admin spectate him!!', 'ADMIN HE IS RIGHT THERE', 'ban him ban him ban him', 'admin pls'];
 CHAT.adminClean = ['the reports were ignored??', 'WHAT', 'are you blind??', 'the admin is in on it', 'unbelievable', 'he bribed you didnt he'];
-CHAT.adminKick = ['GET OUT', 'JUSTICE', 'finally', 'bye cheater', 'the system works'];
+CHAT.adminKick = ['justice is served', 'GET OUT', 'JUSTICE', 'finally', 'bye cheater', 'the system works'];
 CHAT.banned = ['the hammer has fallen', 'bye bye cheater', 'BANNED LMAO', 'ez ban', 'BotGuard actually works??', 'press F', 'enjoy your new account'];
 CHAT.jumpshot = ['parkour with a sniper', 'mid air flick??', 'tony hawk with a gun', 'he is jumping around like a frog', 'air jordan over here', 'mid air??', 'he jumped and hit that', 'bro is doing tricks', 'flying headshot lmao', 'show off', 'how do you aim in the air', 'parkour aimbot'];
 CHAT.rivalCall = ['two cheaters fighting, grab popcorn', 'cheater vs cheater, this is cinema', '{n} is cheating too lol', 'two cheaters in one lobby??', 'report {n} as well', 'is everyone walling today', '{n} has walls, i saw it'];
