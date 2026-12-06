@@ -1265,7 +1265,7 @@ Object.assign(CHAT, {
   lastBot: ['ok solo mode activated', 'tell my squad i tried', 'last one standing, wish me luck', 'it is all on me now', 'just me left', 'ok 1v1 me', 'i got this', 'where did everyone go', 'help', 'great, its on me again'],
   clutchLost: ['he took the whole round alone', 'how did he clutch that', 'ACE??', 'he killed all of us', 'that round was not legit', 'we lost to ONE guy'],
   clutchWon: ['round secured, ez', 'ez round', 'got him', 'round is ours', 'nice try solo', 'too easy'],
-  teamGreet: ['gl team', 'lets win this', 'stick together blue', 'who is carrying', 'ok team, focus up'],
+  teamGreet: ['blue team best team', 'gl team', 'lets win this', 'stick together blue', 'who is carrying', 'ok team, focus up'],
   allyNice: ['legend', 'please never leave this lobby', 'you are cracked teammate', 'best duo ever', 'keep carrying', 'nice', 'carry us', 'this guy is insane', 'stay with him', 'i am following you', 'MVP', 'ok you play, i watch'],
   allySus: ['ngl he might be cheating... but he is on our team', 'report? nah he is carrying', 'i saw nothing', 'he is just good, leave him alone', 'who cares, we are winning'],
   foeTeam: ['their team has a cheater', 'blue has walls', 'switch teams', 'report the guy on blue', 'kick the blue guy'],
