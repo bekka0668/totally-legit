@@ -1089,6 +1089,7 @@ CHAT.revenged = ['fair enough', 'ok we are even', 'revenge? really?', 'fine, one
 CHAT.panic = ['his aim got worse the second the admin joined', 'wait he stopped hitting everything', 'oh now he misses?', 'he turned it off when the admin came lol', 'suddenly legit'];
 
 const SERVER_LINES = [
+  'Server fans at full speed. So are the cheaters.',
   'Reminder: the respawn button is not a strategy.',
   'Thank you for choosing BOTCAMP. You had no other choice.',
   'Free hugs at spawn. Bring armor.',
