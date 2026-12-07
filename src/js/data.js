@@ -1146,6 +1146,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'Bots fear me. Admins tolerate me.',
     'I keep my cheats in a lunchbox. Very secure.',
     'The anti-cheat and I are on a first name basis.',
     'I accept credits, salt, and shiny objects.',
