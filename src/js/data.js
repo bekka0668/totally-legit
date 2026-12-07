@@ -1278,7 +1278,7 @@ Object.assign(CHAT, {
   teamGreet: ['lets carry this', 'blue team ready', 'blue team best team', 'gl team', 'lets win this', 'stick together blue', 'who is carrying', 'ok team, focus up'],
   allyNice: ['you are carrying hard', 'teach me your ways', 'i owe you one', 'i will just follow you', 'please carry me forever', 'legend', 'please never leave this lobby', 'you are cracked teammate', 'best duo ever', 'keep carrying', 'nice', 'carry us', 'this guy is insane', 'stay with him', 'i am following you', 'MVP', 'ok you play, i watch'],
   allySus: ['cheats or not, we are winning', 'i see nothing, i hear nothing', 'not my business, keep winning', 'ngl he might be cheating... but he is on our team', 'report? nah he is carrying', 'i saw nothing', 'he is just good, leave him alone', 'who cares, we are winning'],
-  foeTeam: ['their guy is not normal', 'their team has a cheater', 'blue has walls', 'switch teams', 'report the guy on blue', 'kick the blue guy'],
+  foeTeam: ['their carry is not legit', 'their guy is not normal', 'their team has a cheater', 'blue has walls', 'switch teams', 'report the guy on blue', 'kick the blue guy'],
 });
 
 // the gun order for Hand-Me-Downs: big and silly first, the humble pistol last
