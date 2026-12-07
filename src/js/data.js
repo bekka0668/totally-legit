@@ -1146,6 +1146,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'Every cheat comes with a free excuse.',
     'Raccoons do not do returns.',
     'My prices are fair. My methods are not.',
     'Bots fear me. Admins tolerate me.',
