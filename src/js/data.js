@@ -1054,7 +1054,7 @@ const CHAT = {
   bossDown: ['system shutting down', 'i will tell the other bosses', 'my health bar was a lie', 'restoring from backup', 'i was supposed to be the final level', 'the boss has fallen', 'i will respawn... stronger', 'i... have been... patched out', 'impossible', 'tell my creators... i tried', 'gg i guess'],
   gungame: ['he is speedrunning the list', 'last weapon incoming', 'he is collecting guns like stickers', 'his loadout is a slot machine', 'he has a new gun every kill', 'why does he keep switching guns', 'he is speedrunning the arsenal', 'one more gun and he wins', 'STOP HIM BEFORE THE LAST GUN'],
   headsOnly: ['my head is a magnet', 'he does not believe in bodies', 'every shot is a headshot', 'my helmet is useless', 'he forgot bodies exist', 'headshots only and he never misses', 'every bullet in the head', 'he is not even aiming at bodies'],
-  moon: ['gravity is optional for him', 'he is jumping over buildings', 'how is he jumping that high', 'moon gravity and aimbot is a crime', 'houston we have a cheater', 'one small step for cheaters'],
+  moon: ['he is in orbit now', 'gravity is optional for him', 'he is jumping over buildings', 'how is he jumping that high', 'moon gravity and aimbot is a crime', 'houston we have a cheater', 'one small step for cheaters'],
   botKill: ['one down', 'tidy', 'got one', 'easy', 'next', 'too slow bot', 'nice', 'got him', 'lol', 'ty'],
 };
 
