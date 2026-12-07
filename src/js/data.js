@@ -1218,7 +1218,7 @@ const BANDIT_QUIPS = {
     'That crossbow? Quietest thing I sell. BotGuard barely hears it.',
     'Daily jobs pay double. I am feeling generous. Do not get used to it.',
   ],
-  broke: ["Come back with more credits. I don't do layaway.", 'Window shopping is free. Everything else costs.'],
+  broke: ['Credits first, cheats second.', "Come back with more credits. I don't do layaway.", 'Window shopping is free. Everything else costs.'],
   bought: ['Pleasure doing business.', "Injected. Don't ask how.", "Ooh, that one's my favorite.", 'Enjoy. Responsibly. Or not.', 'Another satisfied customer.'],
   locked: ['Buy the one above it first. I have a system.'],
 };
