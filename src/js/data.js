@@ -1071,7 +1071,7 @@ const ADMIN_LINES = {
   join: ['spectating. behave.', 'my inbox is on fire, what happened', 'ok what is going on in here', 'got 40 reports, spectating', 'who is the problem', 'reports came in. watching.', 'admin here. play normal.', 'i was eating dinner. this better be good'],
   watching: ['writing this down', 'that was a nice angle. too nice.', 'adjusting the replay speed', 'zooming in on your crosshair', 'interesting angle', 'mhm', 'i see you', 'hold on, rewinding the demo', 'hmm', 'still watching', 'interesting', 'keep playing', 'taking notes', 'recording'],
   clean: ['i checked twice. nothing.', 'clean as a whistle. go home', 'all good here, carry on', 'no evidence, reports dismissed', 'he is clean, you are all just bad', 'ticket closed: skill issue', 'looks legit to me', 'nothing here, back to dinner', 'he is just good. stop reporting', 'false alarm. closing the ticket', 'cant find anything. gg'],
-  kick: ['yeah no. kicked.', 'that was not legit. bye', 'kicking for "suspicious gameplay"', 'enough of that. kicked'],
+  kick: ['out you go', 'yeah no. kicked.', 'that was not legit. bye', 'kicking for "suspicious gameplay"', 'enough of that. kicked'],
   bribe: ['...ok i saw nothing', 'transfer received. going afk', 'i am suddenly very busy', 'nice doing business'],
 };
 CHAT.adminCheer = ['hi admin, he is the cheater', 'the admin is here, finally', 'admin pls watch him', 'admin look at the killfeed', 'an actual admin!!', 'look at him admin, LOOK', 'FINALLY AN ADMIN', 'admin spectate him!!', 'ADMIN HE IS RIGHT THERE', 'ban him ban him ban him', 'admin pls'];
