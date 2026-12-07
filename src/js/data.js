@@ -1089,6 +1089,7 @@ CHAT.revenged = ['revenge accepted', 'fine, we are even', 'fair enough', 'ok we 
 CHAT.panic = ['his aim went on vacation', 'suddenly a bronze player', 'his aim got worse the second the admin joined', 'wait he stopped hitting everything', 'oh now he misses?', 'he turned it off when the admin came lol', 'suddenly legit'];
 
 const SERVER_LINES = [
+  'Hitboxes were measured by hand.',
   'This message was sponsored by nobody.',
   'Today is a great day to respawn.',
   'Please keep your elbows inside the lobby.',
