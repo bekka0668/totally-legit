@@ -1162,6 +1162,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'Aim is overrated. Cheats are underrated.',
     'I do business. You do damage.',
     'Discounts for loyal cheaters. Not today though.',
     'My cheats are 100 percent organic.',
