@@ -1089,6 +1089,7 @@ CHAT.revenged = ['you got me back', 'ok i deserved it', 'payback', 'got me back'
 CHAT.panic = ['his aim took a holiday', 'he just started missing', 'he went quiet when the admin came', 'his aim went missing', 'his aim went on vacation', 'suddenly a bronze player', 'his aim got worse the second the admin joined', 'wait he stopped hitting everything', 'oh now he misses?', 'he turned it off when the admin came lol', 'suddenly legit'];
 
 const SERVER_LINES = [
+  'All cheaters will be reviewed. Eventually.',
   'Please do not lick the screen.',
   'This server runs on hope.',
   'Respawning is free today.',
