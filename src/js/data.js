@@ -1246,7 +1246,7 @@ const BANDIT_QUIPS = {
     'That crossbow? Quietest thing I sell. BotGuard barely hears it.',
     'Daily jobs pay double. I am feeling generous. Do not get used to it.',
   ],
-  broke: ['Earn some, then come back.', 'No credits, no cheats.', 'Your wallet is giving me nothing.', 'Credits first, cheats second.', "Come back with more credits. I don't do layaway.", 'Window shopping is free. Everything else costs.'],
+  broke: ['That is not enough credits, friend.', 'Earn some, then come back.', 'No credits, no cheats.', 'Your wallet is giving me nothing.', 'Credits first, cheats second.', "Come back with more credits. I don't do layaway.", 'Window shopping is free. Everything else costs.'],
   bought: ['That one is popular.', 'Good pick.', 'Use it wisely. Or loudly.', 'No refunds, no regrets.', 'Fresh from the oven.', 'Pleasure doing business.', "Injected. Don't ask how.", "Ooh, that one's my favorite.", 'Enjoy. Responsibly. Or not.', 'Another satisfied customer.'],
   locked: ['Need the earlier one first.', 'Patience. One cheat at a time.', 'Buy the one above it first. I have a system.'],
 };
