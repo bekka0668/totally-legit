@@ -1154,6 +1154,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'Trust me. I am a raccoon.',
     'Bargains today. Probably.',
     'You look like someone who needs an aimbot.',
     'My shop never closes.',
