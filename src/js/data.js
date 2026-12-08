@@ -957,7 +957,7 @@ const MAP_BY_ID = Object.fromEntries(MAPS.map(m => [m.id, m]));
 
 /* ---------------- names & chat ---------------- */
 const BOT_NAMES = [
-  'Spray_N_Pray', 'Couch_Potato_9', 'Crouch_Spam', 'Sneaky_Sid', 'Ping_Pong_Pat', 'Reload_Rhea', 'Mousepad_Mo', 'Tryhard_Tim', 'DefaultSkin', 'NoScope_Nora', 'Hitbox_Hank', 'Lag_Lord', 'Buffer_Bob', 'SpawnCamper', 'Pixel_Pete', 'xX_Gary_Xx', 'TacticalToaster', 'bot_kevin', 'SweatyPalms', 'AFK_Andy', 'CampingCarl', 'PingSpike',
+  'Frag_Fred', 'Spray_N_Pray', 'Couch_Potato_9', 'Crouch_Spam', 'Sneaky_Sid', 'Ping_Pong_Pat', 'Reload_Rhea', 'Mousepad_Mo', 'Tryhard_Tim', 'DefaultSkin', 'NoScope_Nora', 'Hitbox_Hank', 'Lag_Lord', 'Buffer_Bob', 'SpawnCamper', 'Pixel_Pete', 'xX_Gary_Xx', 'TacticalToaster', 'bot_kevin', 'SweatyPalms', 'AFK_Andy', 'CampingCarl', 'PingSpike',
   'FragileFrank', 'MidLaneMike', 'Respawn_Ronnie', 'BoxMuncher', 'PeekABoo', 'LagMaster3000', 'DadGamer42', 'Mr_Clutch',
   'RageQuitRita', 'Sir_Spams_A_Lot', 'UnitTest_07', 'Rusty_Bolt', 'ServoSteve', 'CPU_Carl', 'Glitchy', 'Wobble',
   'NullPointer', 'DivByZero', 'Byte_Me', 'Clanky', 'Bolts_McGee', 'RoboRita', 'Toaster_Pro', 'MicrowaveMan',
