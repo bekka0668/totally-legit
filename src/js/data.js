@@ -1074,7 +1074,7 @@ const ADMIN_LINES = {
   kick: ['that is a kick', 'out you go', 'yeah no. kicked.', 'that was not legit. bye', 'kicking for "suspicious gameplay"', 'enough of that. kicked'],
   bribe: ['i am going on break now', 'my screen just went dark, weird', '...ok i saw nothing', 'transfer received. going afk', 'i am suddenly very busy', 'nice doing business'],
 };
-CHAT.adminCheer = ['admin is in, finally', 'hi admin, he is the cheater', 'the admin is here, finally', 'admin pls watch him', 'admin look at the killfeed', 'an actual admin!!', 'look at him admin, LOOK', 'FINALLY AN ADMIN', 'admin spectate him!!', 'ADMIN HE IS RIGHT THERE', 'ban him ban him ban him', 'admin pls'];
+CHAT.adminCheer = ['look at this guy admin', 'admin is in, finally', 'hi admin, he is the cheater', 'the admin is here, finally', 'admin pls watch him', 'admin look at the killfeed', 'an actual admin!!', 'look at him admin, LOOK', 'FINALLY AN ADMIN', 'admin spectate him!!', 'ADMIN HE IS RIGHT THERE', 'ban him ban him ban him', 'admin pls'];
 CHAT.adminClean = ['that admin is blind', 'i want a second opinion', 'how is he clean', 'the reports were ignored??', 'WHAT', 'are you blind??', 'the admin is in on it', 'unbelievable', 'he bribed you didnt he'];
 CHAT.adminKick = ['see you never', 'kicked and deserved', 'the hammer swung', 'justice is served', 'GET OUT', 'JUSTICE', 'finally', 'bye cheater', 'the system works'];
 CHAT.banned = ['account deleted lol', 'ban hammer goes bonk', 'another one bites the ban', 'should have bought the expensive one', 'rip to the account', 'the hammer has fallen', 'bye bye cheater', 'BANNED LMAO', 'ez ban', 'BotGuard actually works??', 'press F', 'enjoy your new account'];
