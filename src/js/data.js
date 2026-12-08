@@ -1162,6 +1162,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'Cheats sold fresh daily.',
     'Everything here is fully tested. On bots.',
     'Trust me. I am a raccoon.',
     'Bargains today. Probably.',
