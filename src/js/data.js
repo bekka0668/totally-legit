@@ -1162,6 +1162,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'My cheats are 100 percent organic.',
     'Bots cannot report what they cannot see.',
     'I am not a criminal. I am a merchant.',
     'Nobody needs to know where you got this.',
