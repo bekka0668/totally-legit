@@ -1086,7 +1086,7 @@ CHAT.nade = ['he threw it across the map', 'that nade had my name on it', 'grena
 CHAT.xbow = ['he is a medieval sniper', 'sniped by an arrow', 'quiet but rude', 'bonk from a crossbow', 'got bonked by an arrow', 'pew. i mean thwip', 'medieval aimbot', 'did he just shoot me with a stick', 'silent but deadly', 'i didnt even hear it', 'robin hood over here'];
 CHAT.minigun = ['that thing is loud', 'the room is full of bullets', 'he is spraying the whole map', 'the loud gun is here', 'the spinny gun is out again', 'brrrrrrt', 'the hair dryer is back', 'WHAT IS THAT NOISE', 'he brought a minigun', 'bro is blow drying the map', 'that thing never reloads'];
 CHAT.revenged = ['payback', 'got me back', 'revenge accepted', 'fine, we are even', 'fair enough', 'ok we are even', 'revenge? really?', 'fine, one each', 'you held a grudge huh', 'i deserved that'];
-CHAT.panic = ['his aim went on vacation', 'suddenly a bronze player', 'his aim got worse the second the admin joined', 'wait he stopped hitting everything', 'oh now he misses?', 'he turned it off when the admin came lol', 'suddenly legit'];
+CHAT.panic = ['his aim went missing', 'his aim went on vacation', 'suddenly a bronze player', 'his aim got worse the second the admin joined', 'wait he stopped hitting everything', 'oh now he misses?', 'he turned it off when the admin came lol', 'suddenly legit'];
 
 const SERVER_LINES = [
   'Remember to blink between matches.',
