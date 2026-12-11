@@ -957,6 +957,7 @@ const MAP_BY_ID = Object.fromEntries(MAPS.map(m => [m.id, m]));
 
 /* ---------------- names & chat ---------------- */
 const BOT_NAMES = [
+  'Molotov_Tom',
   'Bea_Gamer',
   'Nugget_Ray',
   'Otter_Mo',
