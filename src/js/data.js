@@ -5737,6 +5737,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'I could sell sand to a desert map.',
     'Fresh stock, no questions.',
     'Aim is overrated. Cheats are underrated.',
     'I do business. You do damage.',
