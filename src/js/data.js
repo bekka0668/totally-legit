@@ -5654,6 +5654,7 @@ CHAT.revenged = ['fair play', 'revenge taken', 'you got me back', 'ok i deserved
 CHAT.panic = ['he turned off something', 'suddenly a normal player', 'his aim took a holiday', 'he just started missing', 'he went quiet when the admin came', 'his aim went missing', 'his aim went on vacation', 'suddenly a bronze player', 'his aim got worse the second the admin joined', 'wait he stopped hitting everything', 'oh now he misses?', 'he turned it off when the admin came lol', 'suddenly legit'];
 
 const SERVER_LINES = [
+  'Server maintenance is scheduled for never.',
   'Keep calm and respawn.',
   'Today is double fun day. Not really.',
   'The bots are on their best behavior. Supposedly.',
