@@ -5740,6 +5740,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'Every aimbot comes with a smile.',
     'Prices go up when admins are watching.',
     'My cheats do not judge. I do, a little.',
     'I am the only honest dishonest dealer.',
