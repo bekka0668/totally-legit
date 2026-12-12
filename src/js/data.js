@@ -5740,6 +5740,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'Buy two, get suspicion for free.',
     'Every aimbot comes with a smile.',
     'Prices go up when admins are watching.',
     'My cheats do not judge. I do, a little.',
