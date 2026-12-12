@@ -5740,6 +5740,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'Got something special in the back.',
     'Window shoppers get a discount on nothing.',
     'I could sell sand to a desert map.',
     'Fresh stock, no questions.',
