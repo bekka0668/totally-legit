@@ -5740,6 +5740,7 @@ const SERVER_LINES = [
 
 const BANDIT_QUIPS = {
   idle: [
+    'My cheats do not judge. I do, a little.',
     'I am the only honest dishonest dealer.',
     'Got something special in the back.',
     'Window shoppers get a discount on nothing.',
