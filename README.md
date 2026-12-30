@@ -62,7 +62,7 @@ Cheats that add bots always add them to the enemy team. Wallhack and aimbot igno
 - **New account** (Stats tab): once you own every lobby and 40 cheats, start over for a permanent credit multiplier.
 
 ## Files
-
+ 
 - `TotallyLegit.html` is the whole game in one file, built from `src/`. `index.html` is the same file, for GitHub Pages.
 - `src/js/` holds the code: `gl.js` (WebGL renderer), `world.js` (maps, collision, pathfinding), `match.js` (gameplay, bots, cheats), `extras.js` (killstreaks, social hacks, weapon/time/economy mods, raid boss, gun game, contracts, ranks, achievements), `anticheat.js` (BotGuard detection, admins, kicks and bans), `chat.js` (lobby chat and suspicion), `hub.js` / `hud.js` (UI), `data.js` (weapons, cheat trees, maps, chat lines).
 - After editing `src/`, rebuild with `node build.js`.
